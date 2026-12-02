@@ -64,6 +64,7 @@ for i, ((a, b), s) in enumerate(zip(shots, S + [S[-1]])):
     if s.get("coins"):
         for k in range(3): add(sfx, cling(), a + (10 + k * 7 + 8) / FPS, 0.8)
     if s.get("sign") == 2: add(sfx, boom(), a + 11 / FPS, 0.8)
+    if s.get("stamp"): add(sfx, boom()[: SR // 3], a + 0.55, 0.6)
     if s.get("cam") == "card":
         t = np.arange(int((b - a) * SR)) / SR
         rew = np.sin(2 * np.pi * np.cumsum(900 - 700 * t / (b - a)) / SR) * 0.12 * np.sin(np.pi * t / (b - a))
@@ -89,6 +90,19 @@ def draw_words(img, lines_words, size, y, age):
             d.text((x, yy), w, font=f, fill=COLS.get(c, (255, 255, 255)), anchor="lm", stroke_width=int(size * .09), stroke_fill=(0, 0, 0))
         yy += size * 1.18
 
+STAMP_COL = {"MYTHOS": (250, 160, 20), "FALSCH": (225, 40, 40), "FAKT": (30, 180, 90), "RICHTIG": (30, 180, 90)}
+def draw_stamp(img, word, age):
+    col = STAMP_COL.get(word, (225, 40, 40))
+    f = ImageFont.truetype(F_BLACK, 120); d0 = ImageDraw.Draw(img)
+    tw = d0.textlength(word, font=f)
+    st = Image.new("RGBA", (int(tw) + 110, 210), (0, 0, 0, 0)); d = ImageDraw.Draw(st)
+    d.rounded_rectangle([8, 8, st.width - 8, 202], 26, outline=col + (255,), width=14)
+    d.text((st.width / 2, 108), word, font=f, fill=col + (255,), anchor="mm")
+    sc_ = 1 + 1.2 * max(0, 1 - age / 0.12)
+    st = st.rotate(-12, expand=True, resample=Image.BICUBIC)
+    st = st.resize((int(st.width * sc_), int(st.height * sc_)), Image.BICUBIC)
+    img.alpha_composite(st, (int(W / 2 - st.width / 2), int(640 - st.height / 2)))
+
 def grade(im, g):
     im = ImageEnhance.Brightness(im).enhance(1.22); im = ImageEnhance.Color(im).enhance(1.35); im = ImageEnhance.Contrast(im).enhance(1.08)
     if g == "cold": im = ImageEnhance.Brightness(Image.blend(im, Image.new("RGB", im.size, (30, 50, 120)), 0.28)).enhance(0.88)
@@ -111,7 +125,7 @@ for fi in range(nf):
         txt = s["card"]; k = int(len(txt) * min(1, (t - a) / 0.8))
         d.text((W / 2, H / 2), txt[:k], font=big, fill=(255, 255, 255), anchor="mm")
         # rewind scanlines
-        if int(t * 12) % 2 == 0: d.text((W / 2, H / 2 + 140), "◀◀", font=mid, fill=(250, 204, 21), anchor="mm")
+        if "VORHER" in txt and int(t * 12) % 2 == 0: d.text((W / 2, H / 2 + 140), "◀◀", font=mid, fill=(250, 204, 21), anchor="mm")
         im = im.convert("RGBA")
     else:
         im = Image.open(frames[min(fi, len(frames) - 1)]).convert("RGB").resize((W, H), Image.BICUBIC)
@@ -122,6 +136,8 @@ for fi in range(nf):
         lines = [(w, c) for w, c in s["txt"]]
         size = 108 if max(len(w) for w, _ in lines) <= 12 else 92
         draw_words(im, lines, size, 300, t - a)
+    if si < len(S) and s.get("stamp") and t - a >= 0.55:
+        draw_stamp(im, s["stamp"], t - a - 0.55)
     if si >= len(S):  # end card overlay
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
         p = min(1, (t - a) / 0.3)
@@ -130,7 +146,7 @@ for fi in range(nf):
         d.text((W / 2, 1440), "@knowtomoney67", font=mid, fill=(255, 255, 255, int(255 * p)), anchor="mm")
         d.text((W / 2, 1515), "Allgemeine Infos – keine Anlageberatung", font=small, fill=(180, 185, 200, int(255 * p)), anchor="mm")
         im.alpha_composite(ov)
-        draw_words(im, [("ZUERST SPAREN.", "g"), ("DANN AUSGEBEN.", None)], 92, 300, 1)
+        draw_words(im, [tuple(x) for x in S[-1].get("txt", [])], 92, 300, 1)
     ff.stdin.write(im.convert("RGB").tobytes())
 ff.stdin.close(); ff.wait()
 os.replace("final.tmp.mp4", "final.mp4"); print("ok")

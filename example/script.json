@@ -1,0 +1,377 @@
+[
+ {
+  "t": "Das ist Max. Er ist dreiundzwanzig und steckt tief im Dispo.",
+  "cam": "max_sad",
+  "grade": "cold",
+  "txt": [
+   [
+    "MAX, 23:",
+    null
+   ],
+   [
+    "IM DISPO.",
+    "r"
+   ]
+  ],
+  "max": "sad",
+  "tim": "idle",
+  "sign": 1,
+  "boxes": 1,
+  "carT": 1,
+  "carM": 0,
+  "stack": 7
+ },
+ {
+  "t": "Jeden Monat zahlt er dafür Zinsen. Oft über zehn Prozent.",
+  "cam": "max_close",
+  "grade": "cold",
+  "txt": [
+   [
+    "ZINSEN:",
+    null
+   ],
+   [
+    "10 %+",
+    "r"
+   ]
+  ],
+  "max": "sad",
+  "tim": "idle",
+  "sign": 1,
+  "boxes": 1,
+  "carT": 1,
+  "carM": 0,
+  "stack": 7
+ },
+ {
+  "t": "Und das ist Tim. Gleiches Alter, gleicher Job. Aber ganz entspannt.",
+  "cam": "tim_win",
+  "grade": "gold",
+  "txt": [
+   [
+    "TIM, 23:",
+    null
+   ],
+   [
+    "ENTSPANNT.",
+    "g"
+   ]
+  ],
+  "max": "sad",
+  "tim": "wave",
+  "sign": 1,
+  "boxes": 1,
+  "carT": 1,
+  "carM": 0,
+  "stack": 7
+ },
+ {
+  "t": "Wie kann das sein? Gehen wir fünf Jahre zurück.",
+  "cam": "card",
+  "grade": "none",
+  "card": "5 JAHRE VORHER…",
+  "max": "idle",
+  "tim": "idle",
+  "sign": 0,
+  "boxes": 0,
+  "carT": 0,
+  "carM": 0,
+  "stack": 0
+ },
+ {
+  "t": "Beide bekommen ihr erstes Gehalt. Genau gleich viel.",
+  "cam": "wide",
+  "grade": "none",
+  "txt": [
+   [
+    "GLEICHES",
+    null
+   ],
+   [
+    "GEHALT.",
+    "y"
+   ]
+  ],
+  "max": "look",
+  "tim": "look",
+  "sign": 0,
+  "boxes": 0,
+  "carT": 0,
+  "carM": 0,
+  "stack": 0,
+  "coins": 1
+ },
+ {
+  "t": "Max denkt: Endlich Geld! Neue Sneaker, neues Handy, jeden Abend Essen bestellen.",
+  "cam": "max_close",
+  "grade": "none",
+  "txt": [
+   [
+    "ER GIBT",
+    null
+   ],
+   [
+    "ALLES",
+    "r"
+   ],
+   [
+    "AUS.",
+    null
+   ]
+  ],
+  "max": "party",
+  "tim": "idle",
+  "sign": 0,
+  "boxes": 2,
+  "carT": 0,
+  "carM": 0,
+  "stack": 0
+ },
+ {
+  "t": "Und dazu noch drei Streaming-Abos, die er kaum nutzt.",
+  "cam": "max_party2",
+  "grade": "none",
+  "txt": [
+   [
+    "+ 3 ABOS,",
+    null
+   ],
+   [
+    "KAUM GENUTZT.",
+    "r"
+   ]
+  ],
+  "max": "party",
+  "tim": "idle",
+  "sign": 0,
+  "boxes": 2,
+  "carT": 0,
+  "carM": 0,
+  "stack": 0
+ },
+ {
+  "t": "Tim macht es anders. Am Zahltag geht automatisch ein Teil aufs Sparkonto.",
+  "cam": "tim_safe",
+  "grade": "none",
+  "txt": [
+   [
+    "ER SPART",
+    null
+   ],
+   [
+    "ZUERST.",
+    "g"
+   ]
+  ],
+  "max": "idle",
+  "tim": "safe",
+  "sign": 0,
+  "boxes": 1,
+  "carT": 0,
+  "carM": 0,
+  "stack": 1
+ },
+ {
+  "t": "So baut er sich Monat für Monat einen Notgroschen auf.",
+  "cam": "tim_close",
+  "grade": "none",
+  "txt": [
+   [
+    "NOT-",
+    null
+   ],
+   [
+    "GROSCHEN.",
+    "g"
+   ]
+  ],
+  "max": "idle",
+  "tim": "thumbs",
+  "sign": 0,
+  "boxes": 1,
+  "carT": 0,
+  "carM": 0,
+  "stack": 2
+ },
+ {
+  "t": "Zwei Jahre später. Bei beiden geht das Auto kaputt.",
+  "cam": "cars",
+  "grade": "none",
+  "txt": [
+   [
+    "AUTO KAPUTT:",
+    null
+   ],
+   [
+    "2.000 €",
+    "r"
+   ]
+  ],
+  "max": "shock",
+  "tim": "shock",
+  "sign": 0,
+  "boxes": 1,
+  "carT": 1,
+  "carM": 1,
+  "stack": 5,
+  "smoke": 1
+ },
+ {
+  "t": "Tim bezahlt die Reparatur einfach von seinem Notgroschen.",
+  "cam": "tim_close",
+  "grade": "none",
+  "txt": [
+   [
+    "TIM:",
+    null
+   ],
+   [
+    "ZAHLT BAR.",
+    "g"
+   ]
+  ],
+  "max": "idle",
+  "tim": "thumbs",
+  "sign": 0,
+  "boxes": 1,
+  "carT": 1,
+  "carM": 1,
+  "stack": 3
+ },
+ {
+  "t": "Max hat nichts gespart. Also rutscht er in den Dispo.",
+  "cam": "max_close",
+  "grade": "cold",
+  "txt": [
+   [
+    "MAX:",
+    null
+   ],
+   [
+    "DISPO.",
+    "r"
+   ]
+  ],
+  "max": "shock",
+  "tim": "idle",
+  "sign": 2,
+  "boxes": 1,
+  "carT": 1,
+  "carM": 1,
+  "stack": 3
+ },
+ {
+  "t": "Und weil er weiter alles ausgibt, wird es jeden Monat teurer.",
+  "cam": "max_sad",
+  "grade": "cold",
+  "txt": [
+   [
+    "JEDEN MONAT",
+    null
+   ],
+   [
+    "TEURER.",
+    "r"
+   ]
+  ],
+  "max": "sad",
+  "tim": "idle",
+  "sign": 1,
+  "boxes": 2,
+  "carT": 1,
+  "carM": 1,
+  "stack": 3
+ },
+ {
+  "t": "Heute, fünf Jahre später, ist der Unterschied riesig.",
+  "cam": "wide",
+  "grade": "none",
+  "txt": [
+   [
+    "HEUTE.",
+    "y"
+   ]
+  ],
+  "max": "sad",
+  "tim": "celebrate",
+  "sign": 1,
+  "boxes": 1,
+  "carT": 1,
+  "carM": 0,
+  "stack": 7
+ },
+ {
+  "t": "Tim dagegen hat ein volles Sparkonto und ein eigenes Auto. Komplett bezahlt.",
+  "cam": "tim_win",
+  "grade": "gold",
+  "txt": [
+   [
+    "VOLLES KONTO.",
+    null
+   ],
+   [
+    "AUTO BEZAHLT.",
+    "g"
+   ]
+  ],
+  "max": "sad",
+  "tim": "celebrate",
+  "sign": 1,
+  "boxes": 1,
+  "carT": 1,
+  "carM": 0,
+  "stack": 7
+ },
+ {
+  "t": "Und das Verrückte: Beide haben gleich viel verdient. Der Unterschied waren nur die ersten Entscheidungen.",
+  "cam": "tim_win",
+  "grade": "gold",
+  "txt": [
+   [
+    "GLEICHES GEHALT.",
+    null
+   ],
+   [
+    "ANDERE",
+    null
+   ],
+   [
+    "ENTSCHEIDUNG.",
+    "y"
+   ]
+  ],
+  "max": "sad",
+  "tim": "celebrate",
+  "sign": 1,
+  "boxes": 1,
+  "carT": 1,
+  "carM": 0,
+  "stack": 7
+ },
+ {
+  "t": "Also: Zuerst sparen, dann ausgeben. Folg mir für mehr Geldwissen.",
+  "cam": "tim_front",
+  "grade": "gold",
+  "txt": [
+   [
+    "ZUERST SPAREN.",
+    "g"
+   ],
+   [
+    "DANN",
+    null
+   ],
+   [
+    "AUSGEBEN.",
+    null
+   ]
+  ],
+  "max": "sad",
+  "tim": "wave",
+  "sign": 1,
+  "boxes": 1,
+  "carT": 1,
+  "carM": 0,
+  "stack": 7
+ }
+]

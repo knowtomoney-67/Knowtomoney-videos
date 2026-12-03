@@ -1,0 +1,9 @@
+[
+ {"t": "Das ist Max. Er ist dreiundzwanzig und hat keinen einzigen Euro auf der hohen Kante.", "shot": "home_max", "grade": "cold", "txt": [["MAX, 23:", null], ["0 € GESPART", "r"]], "max": "sad"},
+ {"t": "Dann geht die Waschmaschine kaputt. Kosten: fünfhundert Euro.", "shot": "home_max", "grade": "cold", "txt": [["WASCHMASCHINE", null], ["KAPUTT!", "r"]], "max": "shock", "stat": ["REPARATUR", "500 €", "r"]},
+ {"t": "Und das ist Tim. Gleiches Alter, gleicher Job.", "shot": "home_tim", "grade": "gold", "txt": [["TIM, 23:", null], ["ENTSPANNT", "g"]], "tim": "idle"},
+ {"t": "Tim hat einen Notgroschen. Drei Monatsgehälter auf einem Tagesgeldkonto.", "shot": "bank", "grade": "gold", "txt": [["NOTGROSCHEN", "y"]], "tim": "thumbs", "coins": 8, "stat": ["TAGESGELD", "6.000 €", "g"]},
+ {"t": "Mythos: Ein Notgroschen bringt nichts, weil er keine Zinsen bringt.", "shot": "map", "txt": [["MYTHOS?", "y"]], "stamp": ["FALSCH", "r"]},
+ {"t": "Was ist am wichtigsten? Notgroschen, Urlaub oder neues Handy?", "shot": "duo", "tim": "idle", "max": "idle", "bars": [["NOTGROSCHEN", 95, "g"], ["URLAUB", 55, "y"], ["HANDY", 30, "r"]]},
+ {"t": "Und jetzt du. Hast du schon einen Notgroschen? Schreib es in die Kommentare.", "shot": "duo", "tim": "wave", "max": "happy", "comment": ["lisa.spart", "Ja, 3 Monatsgehälter!"]}
+]

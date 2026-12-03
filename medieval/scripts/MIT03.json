@@ -1,0 +1,335 @@
+[
+ {
+  "racers": [
+   [
+    "USA",
+    [
+     [
+      178,
+      34,
+      52
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      60,
+      59,
+      110
+     ]
+    ]
+   ],
+   [
+    "BRAZIL",
+    [
+     [
+      0,
+      156,
+      59
+     ],
+     [
+      255,
+      223,
+      0
+     ],
+     [
+      0,
+      39,
+      118
+     ]
+    ]
+   ],
+   [
+    "INDIA",
+    [
+     [
+      255,
+      153,
+      51
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      19,
+      136,
+      8
+     ]
+    ]
+   ],
+   [
+    "GERMANY",
+    [
+     [
+      20,
+      20,
+      20
+     ],
+     [
+      221,
+      0,
+      0
+     ],
+     [
+      255,
+      206,
+      0
+     ]
+    ]
+   ],
+   [
+    "UK",
+    [
+     [
+      1,
+      33,
+      105
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      200,
+      16,
+      46
+     ]
+    ]
+   ],
+   [
+    "MEXICO",
+    [
+     [
+      0,
+      104,
+      71
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      206,
+      17,
+      38
+     ]
+    ]
+   ],
+   [
+    "PHILIPPINES",
+    [
+     [
+      0,
+      56,
+      168
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      206,
+      17,
+      38
+     ]
+    ]
+   ],
+   [
+    "INDONESIA",
+    [
+     [
+      206,
+      17,
+      38
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ]
+  ],
+  "winner_order": [
+   "PHILIPPINES",
+   "INDIA",
+   "BRAZIL",
+   "USA",
+   "MEXICO",
+   "UK",
+   "INDONESIA",
+   "GERMANY"
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "Eight countries. One race down a medieval island. Only one can win.",
+  "phase": "intro",
+  "title": "COUNTRY MARBLE RACE",
+  "title_size": 84
+ },
+ {
+  "scene": "hook",
+  "t": "And the next race is decided by you.",
+  "phase": "intro",
+  "title": "COUNTRY MARBLE RACE",
+  "pill": "YOU DECIDE THE NEXT RACE",
+  "title_size": 84
+ },
+ {
+  "scene": "rules",
+  "t": "Comment your country, and the most commented countries race in part two.",
+  "phase": "intro",
+  "pill": "COMMENT YOUR COUNTRY",
+  "big": "PART 2",
+  "big_size": 110
+ },
+ {
+  "scene": "lineup",
+  "t": "Here are today's racers.",
+  "phase": "lineup",
+  "pill": "TODAY'S RACERS"
+ },
+ {
+  "scene": "lineup",
+  "t": "Eight marbles, one track, and a very steep mountain.",
+  "phase": "lineup",
+  "pill": "TODAY'S RACERS"
+ },
+ {
+  "scene": "lineup",
+  "t": "USA, Brazil, India, Germany, the UK, Mexico, the Philippines and Indonesia.",
+  "phase": "lineup",
+  "pill": "TODAY'S RACERS"
+ },
+ {
+  "scene": "count",
+  "t": "Pick your favorite. Three. Two. One.",
+  "phase": "count",
+  "big": "3 · 2 · 1",
+  "big_size": 170
+ },
+ {
+  "scene": "race",
+  "t": "Go!",
+  "phase": "race",
+  "big": "GO!"
+ },
+ {
+  "scene": "race",
+  "t": "Brazil explodes off the start!",
+  "phase": "race",
+  "lead": "BRAZIL"
+ },
+ {
+  "scene": "race",
+  "t": "Germany takes the first turn way too fast.",
+  "phase": "race",
+  "lead": "GERMANY"
+ },
+ {
+  "scene": "race",
+  "t": "Oh no! Germany hits the wall and drops back!",
+  "phase": "race",
+  "crash": "GERMANY",
+  "big": "CRASH!",
+  "big_size": 120
+ },
+ {
+  "scene": "race",
+  "t": "India is creeping up on the inside line.",
+  "phase": "race",
+  "lead": "INDIA"
+ },
+ {
+  "scene": "race",
+  "t": "The USA comes from nowhere into the top three!",
+  "phase": "race",
+  "lead": "USA"
+ },
+ {
+  "scene": "race",
+  "t": "Mexico and Indonesia are fighting for fifth place back there.",
+  "phase": "race",
+  "lead": "MEXICO"
+ },
+ {
+  "scene": "race",
+  "t": "Halfway down the mountain. India and Brazil, side by side.",
+  "phase": "race",
+  "lead": "INDIA"
+ },
+ {
+  "scene": "race",
+  "t": "But wait. Look at the Philippines!",
+  "phase": "race",
+  "lead": "PHILIPPINES"
+ },
+ {
+  "scene": "race",
+  "t": "They are flying past everyone on the last bend!",
+  "phase": "race",
+  "lead": "PHILIPPINES"
+ },
+ {
+  "scene": "race",
+  "t": "One bend to go. Nobody wants to lose this.",
+  "phase": "race",
+  "lead": "INDIA"
+ },
+ {
+  "scene": "race",
+  "t": "Final stretch. India. Philippines. India. Philippines!",
+  "phase": "race",
+  "lead": "PHILIPPINES"
+ },
+ {
+  "scene": "finish",
+  "t": "And the winner is",
+  "phase": "finish"
+ },
+ {
+  "scene": "podium",
+  "t": "The Philippines! Second place India, third place Brazil.",
+  "phase": "podium",
+  "title": "WINNER!"
+ },
+ {
+  "scene": "podium",
+  "t": "Germany, we need to talk about that first turn.",
+  "phase": "podium",
+  "pill": "GERMANY: LAST PLACE"
+ },
+ {
+  "scene": "podium",
+  "t": "Who was your favorite? Did your country win?",
+  "phase": "podium",
+  "pill": "DID YOUR COUNTRY WIN?"
+ },
+ {
+  "scene": "cta",
+  "t": "Is your country missing? Comment it now. The top countries race in part two.",
+  "phase": "cta",
+  "title": "YOUR COUNTRY?",
+  "cta": [
+   "COMMENT YOUR COUNTRY",
+   "PART 2 COMING"
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Follow so you don't miss the rematch.",
+  "phase": "cta",
+  "title": "YOUR COUNTRY?",
+  "cta": [
+   "FOLLOW FOR PART 2"
+  ]
+ }
+]

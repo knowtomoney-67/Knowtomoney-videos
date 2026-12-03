@@ -1,0 +1,430 @@
+[
+ {
+  "scene": "hook",
+  "t": "Four doors. One of them decides your fate in the Middle Ages.",
+  "title": "PICK A DOOR",
+  "doors": {
+   "n": 4
+  },
+  "spot": "map"
+ },
+ {
+  "scene": "hook",
+  "t": "Pick one now. No switching.",
+  "title": "PICK A DOOR",
+  "keep": true,
+  "pill": "NO SWITCHING!",
+  "doors": {
+   "n": 4
+  },
+  "spot": "map"
+ },
+ {
+  "scene": "hook",
+  "t": "Most people pick the same door. Let's see if you are one of them.",
+  "title": "PICK A DOOR",
+  "keep": true,
+  "pill": "MOST PEOPLE PICK THE SAME",
+  "doors": {
+   "n": 4
+  },
+  "spot": "map"
+ },
+ {
+  "scene": "rules",
+  "t": "Red, blue, yellow, or green. Remember your color. It will matter soon.",
+  "pill": "REMEMBER YOUR COLOR",
+  "doors": {
+   "n": 4
+  },
+  "spot": "map"
+ },
+ {
+  "scene": "count",
+  "t": "Got it? Three. Two. One.",
+  "big": "3 · 2 · 1",
+  "big_size": 170,
+  "big_y": 600,
+  "doors": {
+   "n": 4
+  },
+  "spot": "map"
+ },
+ {
+  "scene": "red",
+  "t": "Door number one. Red.",
+  "title": "DOOR 1: RED",
+  "doors": {
+   "n": 4,
+   "open": 0,
+   "rewards": [
+    "DRAGON!",
+    "",
+    "",
+    ""
+   ]
+  },
+  "spot": "red",
+  "tint": "r"
+ },
+ {
+  "scene": "red",
+  "t": "A dragon lives behind it. And it is very hungry.",
+  "title": "DOOR 1: RED",
+  "keep": true,
+  "chars": [
+   {
+    "who": "dragon",
+    "x": 540,
+    "y": 1180
+   }
+  ],
+  "props": [
+   {
+    "what": "fire",
+    "x": 860,
+    "y": 1230
+   }
+  ],
+  "spot": "red",
+  "tint": "r"
+ },
+ {
+  "scene": "red",
+  "t": "Your sword? Melted. Your horse? Gone. Your shoes? Also gone.",
+  "pill": "EVERYTHING IS GONE",
+  "chars": [
+   {
+    "who": "dragon",
+    "x": 540,
+    "y": 1180
+   }
+  ],
+  "props": [
+   {
+    "what": "fire",
+    "x": 300,
+    "y": 1230
+   },
+   {
+    "what": "fire",
+    "x": 820,
+    "y": 1230
+   }
+  ],
+  "spot": "red",
+  "tint": "r"
+ },
+ {
+  "scene": "red",
+  "t": "Run. Seriously. Run.",
+  "big": "RUN!",
+  "big_col": "r",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "run",
+    "move": [
+     200,
+     1000
+    ]
+   }
+  ],
+  "spot": "red",
+  "tint": "r"
+ },
+ {
+  "scene": "blue",
+  "t": "Door number two. Blue.",
+  "title": "DOOR 2: BLUE",
+  "doors": {
+   "n": 4,
+   "open": 1,
+   "rewards": [
+    "",
+    "THRONE!",
+    "",
+    ""
+   ]
+  },
+  "spot": "blue"
+ },
+ {
+  "scene": "blue",
+  "t": "Congratulations. You are the new king.",
+  "title": "DOOR 2: BLUE",
+  "keep": true,
+  "chars": [
+   {
+    "who": "king",
+    "pose": "up",
+    "jump": true
+   }
+  ],
+  "spot": "blue"
+ },
+ {
+  "scene": "blue",
+  "t": "Gold, a castle, a hundred servants. Everyone in the kingdom wants to be you.",
+  "pill": "EVERYONE WANTS TO BE YOU",
+  "chars": [
+   {
+    "who": "king",
+    "pose": "stand"
+   }
+  ],
+  "props": [
+   {
+    "what": "castle",
+    "x": 540,
+    "y": 1050,
+    "s": 1.0
+   }
+  ],
+  "spot": "blue"
+ },
+ {
+  "scene": "blue",
+  "t": "Bad news: three of your cousins want your crown. Sleep with one eye open.",
+  "pill": "3 COUSINS WANT YOUR CROWN",
+  "chars": [
+   {
+    "who": "king",
+    "pose": "stand",
+    "x": 540
+   },
+   {
+    "who": "knight",
+    "pose": "stand",
+    "x": 230,
+    "plume": [
+     60,
+     124,
+     232
+    ]
+   },
+   {
+    "who": "knight",
+    "pose": "stand",
+    "x": 850,
+    "plume": [
+     60,
+     124,
+     232
+    ]
+   }
+  ],
+  "spot": "blue"
+ },
+ {
+  "scene": "yellow",
+  "t": "Door number three. Yellow.",
+  "title": "DOOR 3: YELLOW",
+  "doors": {
+   "n": 4,
+   "open": 2,
+   "rewards": [
+    "",
+    "",
+    "GOLD!",
+    ""
+   ]
+  },
+  "spot": "yellow"
+ },
+ {
+  "scene": "yellow",
+  "t": "A chest full of gold. You are rich.",
+  "title": "DOOR 3: YELLOW",
+  "keep": true,
+  "props": [
+   {
+    "what": "chest",
+    "x": 540,
+    "y": 1230,
+    "s": 1.6
+   }
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "yellow",
+  "t": "Until the tax collector knocks on your door the next morning.",
+  "pill": "THE TAX COLLECTOR",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 700
+   }
+  ],
+  "props": [
+   {
+    "what": "chest",
+    "x": 330,
+    "y": 1230,
+    "s": 1.2
+   }
+  ],
+  "stamp": [
+   "-50%",
+   "r"
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "yellow",
+  "t": "He takes half. Plus a little extra, for the castle.",
+  "pill": "PLUS A LITTLE EXTRA",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "up",
+    "x": 700
+   }
+  ],
+  "props": [
+   {
+    "what": "coins",
+    "x": 330
+   }
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "green",
+  "t": "Door number four. Green.",
+  "title": "DOOR 4: GREEN",
+  "doors": {
+   "n": 4,
+   "open": 3,
+   "rewards": [
+    "",
+    "",
+    "",
+    "A FARM"
+   ]
+  },
+  "spot": "green"
+ },
+ {
+  "scene": "green",
+  "t": "A small farm. Two pigs. Fresh bread. No dragons, no cousins, no taxes.",
+  "title": "DOOR 4: GREEN",
+  "keep": true,
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 320
+   },
+   {
+    "who": "pig",
+    "x": 640
+   },
+   {
+    "who": "pig",
+    "x": 880
+   }
+  ],
+  "props": [
+   {
+    "what": "bread",
+    "x": 540,
+    "y": 1330
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "green",
+  "t": "You wake up with the sun, eat your bread, and sleep like a baby.",
+  "pill": "PEACEFUL LIFE",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 400
+   },
+   {
+    "who": "pig",
+    "x": 760
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "green",
+  "t": "Honestly? Maybe the best door.",
+  "big": "BEST DOOR?",
+  "big_col": "g",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "up",
+    "jump": true
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "cta",
+  "t": "So which door did you pick? Comment your color.",
+  "title": "WHICH DOOR?",
+  "doors": {
+   "n": 4,
+   "open": "all",
+   "rewards": [
+    "DRAGON",
+    "THRONE",
+    "GOLD",
+    "FARM"
+   ]
+  },
+  "cta": [
+   "RED",
+   "BLUE"
+  ],
+  "spot": "map"
+ },
+ {
+  "scene": "cta",
+  "t": "Red, blue, yellow, or green. Let's see which door wins.",
+  "title": "WHICH DOOR?",
+  "keep": true,
+  "doors": {
+   "n": 4,
+   "open": "all",
+   "rewards": [
+    "DRAGON",
+    "THRONE",
+    "GOLD",
+    "FARM"
+   ]
+  },
+  "cta": [
+   "YELLOW",
+   "GREEN"
+  ],
+  "spot": "map"
+ },
+ {
+  "scene": "cta",
+  "t": "And don't forget it. Your color will matter very soon.",
+  "title": "WHICH DOOR?",
+  "keep": true,
+  "doors": {
+   "n": 4,
+   "open": "all",
+   "rewards": [
+    "DRAGON",
+    "THRONE",
+    "GOLD",
+    "FARM"
+   ]
+  },
+  "pill": "YOUR COLOR WILL MATTER",
+  "follow": "FOLLOW SO YOU DON'T MISS IT",
+  "spot": "map"
+ }
+]

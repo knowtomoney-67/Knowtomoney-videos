@@ -1,0 +1,325 @@
+[
+ {
+  "scene": "hook",
+  "t": "This was the worst job in the Middle Ages.",
+  "title": "THE WORST JOB",
+  "title2": "IN THE MIDDLE AGES",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand"
+   }
+  ],
+  "props": [
+   {
+    "what": "bucket",
+    "x": 760
+   }
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "And no, it wasn't the executioner.",
+  "title": "THE WORST JOB",
+  "keep": true,
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand"
+   }
+  ],
+  "props": [
+   {
+    "what": "bucket",
+    "x": 760
+   }
+  ],
+  "big": "NOT THE EXECUTIONER",
+  "big_size": 80,
+  "big_y": 520
+ },
+ {
+  "scene": "toilets",
+  "t": "Back then, there was no flushing toilet.",
+  "pill": "NO FLUSHING TOILETS",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "castle",
+    "x": 540,
+    "y": 1180,
+    "s": 1.0
+   }
+  ]
+ },
+ {
+  "scene": "toilets",
+  "t": "Castle toilets often dropped straight down a chute in the wall.",
+  "pill": "THE CASTLE TOILET",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "castle",
+    "x": 540,
+    "y": 1180,
+    "s": 1.0
+   }
+  ]
+ },
+ {
+  "scene": "toilets",
+  "t": "In London, around the end of the fourteenth century, there were only sixteen public latrines.",
+  "pill": "LONDON, ~1400",
+  "spot": "yellow",
+  "stat": [
+   "PUBLIC TOILETS",
+   "16"
+  ]
+ },
+ {
+  "scene": "pit",
+  "t": "Everything ended up in a cesspit. And every couple of years, someone had to empty it.",
+  "pill": "THE CESSPIT",
+  "tint": "g",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 380
+   }
+  ],
+  "props": [
+   {
+    "what": "bucket",
+    "x": 720
+   }
+  ]
+ },
+ {
+  "scene": "pit",
+  "t": "That someone was the gong farmer.",
+  "title": "THE GONG FARMER",
+  "tint": "g",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "up",
+    "x": 540,
+    "label": "GONG FARMER"
+   }
+  ]
+ },
+ {
+  "scene": "pit",
+  "t": "The name comes from an old English word, gong, meaning to go. As in, where you go.",
+  "title": "GONG = \"TO GO\"",
+  "tint": "g",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand"
+   }
+  ]
+ },
+ {
+  "scene": "work",
+  "t": "He climbed into the pit, sometimes up to his waist, and filled bucket after bucket by hand.",
+  "pill": "UP TO HIS WAIST",
+  "tint": "g",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "crouch",
+    "x": 420,
+    "wiggle": true
+   }
+  ],
+  "props": [
+   {
+    "what": "bucket",
+    "x": 700
+   },
+   {
+    "what": "bucket",
+    "x": 860
+   }
+  ]
+ },
+ {
+  "scene": "work",
+  "t": "Young boys often helped, crawling into the tightest spaces.",
+  "pill": "BOYS HELPED",
+  "tint": "g",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 360
+   },
+   {
+    "who": "peasant",
+    "pose": "crouch",
+    "x": 700,
+    "sc": 1.5
+   }
+  ]
+ },
+ {
+  "scene": "night",
+  "t": "And he was only allowed to work at night, from nine in the evening to five in the morning.",
+  "pill": "NIGHT SHIFT ONLY",
+  "tint": "b",
+  "stat": [
+   "WORKING HOURS",
+   "9 PM – 5 AM"
+  ],
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "walk",
+    "move": [
+     200,
+     880
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "night",
+  "t": "That's why people also called them nightmen.",
+  "title": "THE NIGHTMEN",
+  "tint": "b",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "walk",
+    "move": [
+     880,
+     300
+    ],
+    "flip": true
+   }
+  ]
+ },
+ {
+  "scene": "night",
+  "t": "The waste had to be carted out of town.",
+  "pill": "OUT OF TOWN",
+  "tint": "b",
+  "chars": [
+   {
+    "who": "horse",
+    "move": [
+     150,
+     800
+    ]
+   }
+  ],
+  "props": [
+   {
+    "what": "bucket",
+    "x": 520
+   }
+  ]
+ },
+ {
+  "scene": "pay",
+  "t": "So who would take this job? Here's the twist.",
+  "big": "THE TWIST",
+  "big_col": "y",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand"
+   }
+  ]
+ },
+ {
+  "scene": "pay",
+  "t": "It paid well. In the late fourteen hundreds, gong farmers charged two shillings per ton.",
+  "pill": "IT PAID WELL",
+  "stat": [
+   "PRICE",
+   "2 SHILLINGS / TON"
+  ],
+  "props": [
+   {
+    "what": "coins",
+    "x": 780
+   }
+  ],
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "up",
+    "x": 400
+   }
+  ]
+ },
+ {
+  "scene": "pay",
+  "t": "Later, at Hampton Court, they earned sixpence a day. A good living for the time.",
+  "pill": "A GOOD LIVING",
+  "props": [
+   {
+    "what": "chest",
+    "x": 760
+   }
+  ],
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "up",
+    "x": 380,
+    "jump": true
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Good money, worst smell. Would you do this job? Tell me in the comments.",
+  "title": "WOULD YOU DO IT?",
+  "cta": [
+   "YES",
+   "NO WAY"
+  ],
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand"
+   }
+  ],
+  "props": [
+   {
+    "what": "bucket",
+    "x": 760
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "And follow for a new medieval fact every day.",
+  "title": "WOULD YOU DO IT?",
+  "keep": true,
+  "follow": "FOLLOW: 1 MEDIEVAL FACT A DAY",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "up",
+    "jump": true
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Tomorrow: did people really die at thirty?",
+  "title": "TOMORROW",
+  "pill": "DID PEOPLE DIE AT 30?",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand"
+   }
+  ]
+ }
+]

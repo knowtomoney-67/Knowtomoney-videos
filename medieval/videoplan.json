@@ -1,0 +1,28 @@
+{
+ "start": "2026-12-04",
+ "note": "Tag 1 = 04.12.2026. Morgens 07:00 Info, mittags 12:00 Mitmach (Tag 1-7) bzw. Serie Four Kingdoms (ab Tag 8). Fakten vor dem Skript immer per Websuche prüfen.",
+ "days": [
+  {"day": 1, "info": "Knights couldn't move in armor? Wrong. | Plattenrüstung ca. 30–50 kg, verteilt über den Körper (Uni Leeds)", "noon": "Mitmach: Your birth month decides your medieval job | 12 Voxel-Figuren mit Berufen | CTA: What did you get?"},
+  {"day": 2, "info": "The worst job in the Middle Ages | Gong Farmer leerte nachts Latrinen | CTA: Would you do this job?", "noon": "Mitmach: Pick a door | 4 Türen Rot/Blau/Gelb/Grün, je ein Schicksal (Gold, Drache, Thron …) | CTA: Which door did you pick?"},
+  {"day": 3, "info": "Did people really die at 30? | Durchschnitt niedrig wegen Kindersterblichkeit | CTA: How old would you get?", "noon": "Mitmach: Country Marble Race | Murmeln mit Länderfarben auf Burg-Rennstrecke | CTA: Comment your country for the next race!"},
+  {"day": 4, "info": "Medieval people thought the Earth was flat? Myth. | CTA: Which myth should we bust next?", "noon": "Mitmach: Country Marble Race – Part 2 | nur Länder aus echten Kommentaren von Tag 3 | CTA: Comment your country for the next race!"},
+  {"day": 5, "info": "Animals were put on trial | Tierprozesse, z. B. gegen Schweine | CTA: Guilty or not guilty?", "noon": "Mitmach: A dragon attacks the village | Cliffhanger | CTA: Should they fight or flee?"},
+  {"day": 6, "info": "The Iron Maiden never existed | spätere Erfindung | CTA: Did you know this?", "noon": "Mitmach: The dragon – Part 2 | Mehrheit der echten Kommentare von Tag 5 entscheidet | CTA: Follow for what happens next"},
+  {"day": 7, "info": "How long did it take to build a castle? | Jahre bis Jahrzehnte; Guédelon | CTA: Guess how long it took!", "noon": "Mitmach: 4 colors. 4 kingdoms. Which one are you? | Farben vorstellen + Serien-Teaser | CTA: Follow so you don't miss your spot"},
+  {"day": 8, "info": "How a boy became a knight | Page → Knappe → Ritter", "noon": "Serie F1: Pick your kingdom | Neu: Beitritt per Kommentar (Farbe, 1×) | Vorlage: ep1.py"},
+  {"day": 9, "info": "Pepper was worth its weight in… money", "noon": "Serie F2: The first citizens | Bürger ziehen ein, Rangliste. Neu: 6 Gebäude als Icons"},
+  {"day": 10, "info": "The Black Death | ca. ein Drittel bis die Hälfte Europas (1347–1351)", "noon": "Serie F3: First buildings | Neu: Gold (Steuern, Schatztruhe)"},
+  {"day": 11, "info": "Did Vikings have horned helmets? | Nein", "noon": "Serie F4: The kings | Neu: Königswahl (Top-Kommentar)"},
+  {"day": 12, "info": "What a peasant ate in a day", "noon": "Serie F5: Level up | Neu: Level-System Lv 1–3"},
+  {"day": 13, "info": "Medieval people never bathed? Wrong. | Badehäuser", "noon": "Serie F6: What buildings do | Neu: Gebäude-Effekte"},
+  {"day": 14, "info": "Unicorn horns were real… sort of | Narwal-Stoßzähne", "noon": "Serie F7: First disaster | Neu: Events, Tower schützt"},
+  {"day": 15, "info": "Why castle windows were so narrow | Schießscharten", "noon": "Serie F8: A kingdom is born | Neu: Titel bei Lv 3"},
+  {"day": 16, "info": "Medieval fast food | Garküchen", "noon": "Serie F9: Borders meet | Neu: Frieden oder Drohung; Harbor nur im Frieden"},
+  {"day": 17, "info": "Why knights had coats of arms", "noon": "Serie F10: The dragon | greift stärkste Farbe an, Cliffhanger"},
+  {"day": 18, "info": "Books were copied by hand", "noon": "Serie F11: Alliances | Neu: Bündnisse"},
+  {"day": 19, "info": "A warhorse cost a fortune", "noon": "Serie F12: War is declared | Neu: Kriegsregeln"},
+  {"day": 20, "info": "The dancing plague of 1518", "noon": "Serie F13: The battle"},
+  {"day": 21, "info": "The trebuchet: medieval artillery", "noon": "Serie F14: The fall | Bürger dürfen 1× wechseln"},
+  {"day": 22, "info": "Archery practice was the law (England)", "noon": "Serie F15: Who rules the island? | Finale + Teaser Staffel 2"}
+ ]
+}

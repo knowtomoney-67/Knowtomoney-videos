@@ -1,0 +1,13 @@
+{
+  "episode": 0,
+  "note": "Four Kingdoms Spielstand. Nur echte, gezählte Kommentare eintragen.",
+  "kingdoms": {
+    "red":    {"citizens": 0, "gold": 100, "buildings": {}, "king": null, "title": null},
+    "blue":   {"citizens": 0, "gold": 100, "buildings": {}, "king": null, "title": null},
+    "yellow": {"citizens": 0, "gold": 100, "buildings": {}, "king": null, "title": null},
+    "green":  {"citizens": 0, "gold": 100, "buildings": {}, "king": null, "title": null}
+  },
+  "joined": {},
+  "alliances": [],
+  "history": []
+}

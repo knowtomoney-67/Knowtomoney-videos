@@ -1,0 +1,266 @@
+[
+ {
+  "scene": "hook",
+  "t": "In the Middle Ages, this little spice was worth a fortune. Pepper.",
+  "title": "PEPPER = FORTUNE?",
+  "props": [
+   {
+    "what": "sack",
+    "x": 540,
+    "s": 1.6
+   }
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "Today it's on every table. Back then, only the rich could afford a lot of it.",
+  "title": "PEPPER = FORTUNE?",
+  "keep": true,
+  "props": [
+   {
+    "what": "sack",
+    "x": 540,
+    "s": 1.6
+   }
+  ],
+  "chars": [
+   {
+    "who": "king",
+    "pose": "stand",
+    "x": 230
+   }
+  ]
+ },
+ {
+  "scene": "ransom",
+  "t": "In the year four hundred eight, the Visigoth king Alaric threatened the city of Rome.",
+  "pill": "ROME, 408 AD",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "viking",
+    "pose": "stand",
+    "x": 330
+   },
+   {
+    "who": "knight",
+    "pose": "stand",
+    "x": 750
+   }
+  ]
+ },
+ {
+  "scene": "ransom",
+  "t": "Rome paid him to go away. Gold, silver, silk... and three thousand pounds of pepper.",
+  "checks": [
+   "GOLD",
+   "SILVER",
+   "SILK",
+   "PEPPER"
+  ],
+  "spot": "red",
+  "props": [
+   {
+    "what": "chest",
+    "x": 360
+   },
+   {
+    "what": "sack",
+    "x": 720
+   }
+  ]
+ },
+ {
+  "scene": "ransom",
+  "t": "Pepper was part of a ransom. For a whole city.",
+  "stat": [
+   "PEPPER IN THE RANSOM",
+   "3,000 POUNDS"
+  ],
+  "big": "FOR A CITY!",
+  "big_col": "y",
+  "spot": "red"
+ },
+ {
+  "scene": "why",
+  "t": "Why so expensive? Pepper grew mainly on one coast in southern India.",
+  "pill": "ONLY FROM INDIA",
+  "spot": "map"
+ },
+ {
+  "scene": "why",
+  "t": "It traveled thousands of kilometers by ship and camel, through the hands of many traders.",
+  "pill": "THOUSANDS OF KILOMETERS",
+  "chars": [
+   {
+    "who": "horse",
+    "move": [
+     150,
+     950
+    ]
+   }
+  ],
+  "props": [
+   {
+    "what": "sack",
+    "x": 540
+   }
+  ],
+  "spot": "map"
+ },
+ {
+  "scene": "why",
+  "t": "And every single trader added his own price.",
+  "pill": "EVERYONE ADDS A PRICE",
+  "spot": "map",
+  "big": "+ + +",
+  "big_col": "y"
+ },
+ {
+  "scene": "money",
+  "t": "Rich families showed off by serving food packed with expensive spices.",
+  "pill": "SHOWING OFF",
+  "spot": "yellow",
+  "chars": [
+   {
+    "who": "king",
+    "pose": "stand",
+    "x": 360
+   },
+   {
+    "who": "lady",
+    "pose": "stand",
+    "x": 720
+   }
+  ],
+  "props": [
+   {
+    "what": "bread",
+    "x": 540,
+    "y": 1330
+   }
+  ]
+ },
+ {
+  "scene": "money",
+  "t": "So pepper was sometimes used like money. For rent, for taxes, even as part of a dowry.",
+  "checks": [
+   "RENT",
+   "TAXES",
+   "DOWRY"
+  ],
+  "props": [
+   {
+    "what": "sack",
+    "x": 540
+   }
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "money",
+  "t": "In London, the pepper traders formed their own powerful guild. It's first recorded in eleven eighty.",
+  "pill": "LONDON PEPPERERS, 1180",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 330
+   },
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 750
+   }
+  ],
+  "props": [
+   {
+    "what": "sack",
+    "x": 540
+   }
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "rent",
+  "t": "And English still has a phrase from that time: a peppercorn rent.",
+  "pill": "\"A PEPPERCORN RENT\"",
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand"
+   }
+  ]
+ },
+ {
+  "scene": "rent",
+  "t": "Today it means a tiny, symbolic rent. Pepper went from treasure to table.",
+  "pill": "TODAY: A TINY RENT",
+  "props": [
+   {
+    "what": "sack",
+    "x": 540,
+    "s": 0.8
+   }
+  ],
+  "spot": "blue"
+ },
+ {
+  "scene": "explore",
+  "t": "The hunt for spices was one big reason Europeans sailed around the world looking for new trade routes.",
+  "pill": "THE SPICE HUNT",
+  "spot": "map",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "plume": [
+     60,
+     124,
+     232
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "What would you pay a fortune for today? Tell me in the comments.",
+  "title": "WHAT WOULD YOU PAY?",
+  "props": [
+   {
+    "what": "sack",
+    "x": 540,
+    "s": 1.4
+   }
+  ],
+  "title_size": 88
+ },
+ {
+  "scene": "cta",
+  "t": "Follow for a new medieval fact every day.",
+  "title": "WHAT WOULD YOU PAY?",
+  "keep": true,
+  "follow": "FOLLOW: 1 MEDIEVAL FACT A DAY",
+  "props": [
+   {
+    "what": "sack",
+    "x": 540,
+    "s": 1.4
+   }
+  ],
+  "title_size": 88
+ },
+ {
+  "scene": "cta",
+  "t": "Tomorrow: the Black Death.",
+  "title": "TOMORROW",
+  "pill": "THE BLACK DEATH",
+  "chars": [
+   {
+    "who": "rat",
+    "x": 540
+   }
+  ]
+ }
+]

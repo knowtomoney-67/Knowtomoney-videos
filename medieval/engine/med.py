@@ -351,9 +351,10 @@ def frame(t):
         for k, s in enumerate(its):
             if lt >= k * dur:
                 cx_ = mid + (k - (len(its) - 1) / 2) * min(260, 980 / len(its))
-                pill(ui, s, cx_, 250, bg=(255, 255, 255), size=38, pad=16, t=(lt - k * dur) / 0.25)
+                cy0 = 250 if not l.get("title") else 420
+                pill(ui, s, cx_, cy0, bg=(255, 255, 255), size=38, pad=16, t=(lt - k * dur) / 0.25)
                 if lt - k * dur > 0.3:
-                    check(d, cx_, 340, 0.9)
+                    check(d, cx_, cy0 + 90, 0.9)
     if l.get("grid"):
         items = l["grid"]
         cols_n = 3

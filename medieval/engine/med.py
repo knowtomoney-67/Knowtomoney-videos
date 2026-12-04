@@ -305,6 +305,9 @@ def frame(t):
     tt_scene = st / 0.3
     if l.get("title"):
         big_title(ui, l["title"], 220, l.get("title_size", 104), t=lt / 0.3 if first_line_of_scene or not l.get("keep") else 1)
+    if l.get("tag"):
+        tg, tc = l["tag"][:2]
+        pill(ui, tg, mid, 110, bg=KC.get(tc, COLS["w"]), fg=(255, 255, 255), size=40, t=1)
     if l.get("title2"):
         big_title(ui, l["title2"], 330, 96, t=(lt - 0.15) / 0.3, color=COLS["y"])
     if l.get("pill"):
@@ -367,7 +370,7 @@ def frame(t):
             cy_ = 520 + (k // cols_n) * 245
             sc = back_out(min(1, tt))
             w, h = 150 * sc, 110 * sc
-            col = [KC["red"], KC["blue"], KC["yellow"], KC["green"]][k % 4]
+            col = [KC["red"], KC["blue"], KC["yellow"], KC["green"]][(k // 3) % 4 if l.get("grid_season") else k % 4]
             d.rounded_rectangle([cx_ - w, cy_ - h, cx_ + w, cy_ + h], 24, fill=(255, 255, 255, 240), outline=col + (255,), width=8)
             d.text((cx_, cy_ - 60 * sc), it[0], font=font(int(44 * sc) + 1), fill=col + (255,), anchor="mm")
             d.text((cx_, cy_ + 10 * sc), it[1], font=font(int(46 * sc) + 1), fill=(30, 40, 60, 255), anchor="mm")

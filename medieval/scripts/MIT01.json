@@ -1,0 +1,621 @@
+[
+ {
+  "scene": "hook",
+  "t": "Your birth month decides your job in the Middle Ages.",
+  "title": "BIRTH MONTH",
+  "title2": "= MEDIEVAL JOB",
+  "spot": "map",
+  "chars": [
+   {
+    "who": "king",
+    "x": 300
+   },
+   {
+    "who": "peasant",
+    "x": 780
+   }
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "Some of you will be rich. Some of you will clean toilets.",
+  "title": "BIRTH MONTH",
+  "title2": "= MEDIEVAL JOB",
+  "keep": true,
+  "spot": "map",
+  "chars": [
+   {
+    "who": "king",
+    "x": 300,
+    "pose": "up",
+    "jump": true
+   },
+   {
+    "who": "peasant",
+    "x": 780
+   }
+  ],
+  "props": [
+   {
+    "what": "bucket",
+    "x": 930,
+    "y": 1230
+   }
+  ],
+  "stamp": [
+   "RICH OR TOILETS?",
+   "y"
+  ],
+  "stamp_size": 70,
+  "stamp_y": 600
+ },
+ {
+  "scene": "hook",
+  "t": "Find your month and stay until the end.",
+  "pill": "FIND YOUR MONTH",
+  "grid": [
+   [
+    "JAN",
+    "???"
+   ],
+   [
+    "FEB",
+    "???"
+   ],
+   [
+    "MAR",
+    "???"
+   ],
+   [
+    "APR",
+    "???"
+   ],
+   [
+    "MAY",
+    "???"
+   ],
+   [
+    "JUN",
+    "???"
+   ],
+   [
+    "JUL",
+    "???"
+   ],
+   [
+    "AUG",
+    "???"
+   ],
+   [
+    "SEP",
+    "???"
+   ],
+   [
+    "OCT",
+    "???"
+   ],
+   [
+    "NOV",
+    "???"
+   ],
+   [
+    "DEC",
+    "???"
+   ]
+  ],
+  "spot": "map",
+  "grid_season": true
+ },
+ {
+  "scene": "rules",
+  "t": "Every season belongs to a kingdom. Red, blue, yellow, or green. Remember yours.",
+  "pill": "REMEMBER YOUR COLOR",
+  "cta": [
+   "RED",
+   "BLUE",
+   "YELLOW",
+   "GREEN"
+  ],
+  "props": [
+   {
+    "what": "shield",
+    "x": 540,
+    "y": 1150,
+    "s": 1.6
+   }
+  ],
+  "spot": "map"
+ },
+ {
+  "scene": "red",
+  "t": "January. You are a knight.",
+  "title": "JANUARY",
+  "tag": [
+   "RED KINGDOM",
+   "red"
+  ],
+  "spot": "red",
+  "chars": [
+   {
+    "who": "knight",
+    "x": 540,
+    "label": "KNIGHT",
+    "plume": [
+     232,
+     72,
+     64
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "red",
+  "t": "Shiny armor, a horse, and a lot of honor. Not bad.",
+  "title": "JANUARY",
+  "keep": true,
+  "tag": [
+   "RED KINGDOM",
+   "red"
+  ],
+  "spot": "red",
+  "chars": [
+   {
+    "who": "knight",
+    "x": 330,
+    "plume": [
+     232,
+     72,
+     64
+    ]
+   },
+   {
+    "who": "horse",
+    "x": 760
+   }
+  ],
+  "pill": "ARMOR + HORSE"
+ },
+ {
+  "scene": "red",
+  "t": "February. Rat catcher. You get paid per rat. Good luck.",
+  "title": "FEBRUARY",
+  "tag": [
+   "RED KINGDOM",
+   "red"
+  ],
+  "spot": "red",
+  "chars": [
+   {
+    "who": "peasant",
+    "x": 380,
+    "label": "RAT CATCHER"
+   },
+   {
+    "who": "rat",
+    "x": 700,
+    "move": [
+     900,
+     640
+    ]
+   },
+   {
+    "who": "rat",
+    "x": 820
+   }
+  ],
+  "pill": "PAID PER RAT"
+ },
+ {
+  "scene": "red",
+  "t": "March. Archer. You guard the castle walls all night.",
+  "title": "MARCH",
+  "tag": [
+   "RED KINGDOM",
+   "red"
+  ],
+  "spot": "red",
+  "chars": [
+   {
+    "who": "archer",
+    "x": 380,
+    "label": "ARCHER"
+   }
+  ],
+  "props": [
+   {
+    "what": "bow",
+    "x": 720,
+    "y": 1230
+   }
+  ]
+ },
+ {
+  "scene": "blue",
+  "t": "April. Baker. Everyone loves you, because everyone needs bread.",
+  "title": "APRIL",
+  "tag": [
+   "BLUE KINGDOM",
+   "blue"
+  ],
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "peasant",
+    "x": 380,
+    "label": "BAKER",
+    "pose": "up"
+   }
+  ],
+  "props": [
+   {
+    "what": "bread",
+    "x": 760,
+    "y": 1230
+   }
+  ]
+ },
+ {
+  "scene": "blue",
+  "t": "May. Spice merchant. One sack of pepper could make you rich.",
+  "title": "MAY",
+  "tag": [
+   "BLUE KINGDOM",
+   "blue"
+  ],
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "lady",
+    "x": 360,
+    "label": "MERCHANT"
+   }
+  ],
+  "props": [
+   {
+    "what": "sack",
+    "x": 740,
+    "y": 1230,
+    "s": 1.2
+   }
+  ]
+ },
+ {
+  "scene": "blue",
+  "t": "June. Monk. You copy books by hand. For years.",
+  "title": "JUNE",
+  "tag": [
+   "BLUE KINGDOM",
+   "blue"
+  ],
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "monk",
+    "x": 360,
+    "label": "MONK"
+   }
+  ],
+  "props": [
+   {
+    "what": "book",
+    "x": 760,
+    "y": 1230
+   }
+  ]
+ },
+ {
+  "scene": "yellow",
+  "t": "July. Jackpot. You are the king.",
+  "title": "JULY",
+  "tag": [
+   "YELLOW KINGDOM",
+   "yellow"
+  ],
+  "spot": "yellow",
+  "big": "JACKPOT!",
+  "big_col": "y",
+  "chars": [
+   {
+    "who": "king",
+    "x": 540,
+    "pose": "up",
+    "jump": true,
+    "label": "KING"
+   }
+  ]
+ },
+ {
+  "scene": "yellow",
+  "t": "Gold, a castle, and nobody tells you what to do.",
+  "title": "JULY",
+  "keep": true,
+  "tag": [
+   "YELLOW KINGDOM",
+   "yellow"
+  ],
+  "spot": "yellow",
+  "chars": [
+   {
+    "who": "king",
+    "x": 330
+   }
+  ],
+  "props": [
+   {
+    "what": "chest",
+    "x": 760,
+    "y": 1230,
+    "s": 1.3
+   }
+  ]
+ },
+ {
+  "scene": "yellow",
+  "t": "August. Swineherd. Your best friends are pigs.",
+  "title": "AUGUST",
+  "tag": [
+   "YELLOW KINGDOM",
+   "yellow"
+  ],
+  "spot": "yellow",
+  "chars": [
+   {
+    "who": "peasant",
+    "x": 300,
+    "label": "SWINEHERD"
+   },
+   {
+    "who": "pig",
+    "x": 620
+   },
+   {
+    "who": "pig",
+    "x": 860
+   }
+  ]
+ },
+ {
+  "scene": "yellow",
+  "t": "September. Oh no. Gong farmer.",
+  "title": "SEPTEMBER",
+  "tag": [
+   "YELLOW KINGDOM",
+   "yellow"
+  ],
+  "spot": "yellow",
+  "tint": "y",
+  "chars": [
+   {
+    "who": "peasant",
+    "x": 420,
+    "label": "GONG FARMER",
+    "wiggle": true
+   }
+  ],
+  "props": [
+   {
+    "what": "bucket",
+    "x": 760,
+    "y": 1230
+   }
+  ],
+  "stamp": [
+   "WORST JOB",
+   "r"
+  ]
+ },
+ {
+  "scene": "yellow",
+  "t": "You empty the castle toilets. By hand. At night.",
+  "title": "SEPTEMBER",
+  "keep": true,
+  "tag": [
+   "YELLOW KINGDOM",
+   "yellow"
+  ],
+  "spot": "yellow",
+  "tint": "y",
+  "chars": [
+   {
+    "who": "peasant",
+    "x": 420
+   }
+  ],
+  "props": [
+   {
+    "what": "bucket",
+    "x": 760,
+    "y": 1230
+   }
+  ],
+  "pill": "TOILETS. AT NIGHT."
+ },
+ {
+  "scene": "green",
+  "t": "October. Brewer. You make the ale, so the whole village loves you.",
+  "title": "OCTOBER",
+  "tag": [
+   "GREEN KINGDOM",
+   "green"
+  ],
+  "spot": "green",
+  "chars": [
+   {
+    "who": "peasant",
+    "x": 360,
+    "label": "BREWER",
+    "pose": "up"
+   }
+  ],
+  "props": [
+   {
+    "what": "barrel",
+    "x": 760,
+    "y": 1230
+   }
+  ]
+ },
+ {
+  "scene": "green",
+  "t": "November. Siege engineer. You build the trebuchet.",
+  "title": "NOVEMBER",
+  "tag": [
+   "GREEN KINGDOM",
+   "green"
+  ],
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "x": 300,
+    "label": "ENGINEER",
+    "plume": [
+     60,
+     176,
+     84
+    ]
+   }
+  ],
+  "props": [
+   {
+    "what": "trebuchet",
+    "x": 720,
+    "y": 1230,
+    "s": 1.1
+   }
+  ]
+ },
+ {
+  "scene": "green",
+  "t": "December. Stable master. You care for the king's horses.",
+  "title": "DECEMBER",
+  "tag": [
+   "GREEN KINGDOM",
+   "green"
+  ],
+  "spot": "green",
+  "chars": [
+   {
+    "who": "peasant",
+    "x": 330,
+    "label": "STABLE MASTER"
+   },
+   {
+    "who": "horse",
+    "x": 760
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "So, what did you get? Comment your month and your job.",
+  "title": "WHAT DID",
+  "title2": "YOU GET?",
+  "spot": "map",
+  "grid": [
+   [
+    "JAN",
+    "KNIGHT"
+   ],
+   [
+    "FEB",
+    "RATS"
+   ],
+   [
+    "MAR",
+    "ARCHER"
+   ],
+   [
+    "APR",
+    "BAKER"
+   ],
+   [
+    "MAY",
+    "SPICES"
+   ],
+   [
+    "JUN",
+    "MONK"
+   ],
+   [
+    "JUL",
+    "KING"
+   ],
+   [
+    "AUG",
+    "PIGS"
+   ],
+   [
+    "SEP",
+    "TOILETS"
+   ],
+   [
+    "OCT",
+    "BREWER"
+   ],
+   [
+    "NOV",
+    "SIEGE"
+   ],
+   [
+    "DEC",
+    "HORSES"
+   ]
+  ],
+  "grid_season": true
+ },
+ {
+  "scene": "cta",
+  "t": "King, knight, or gong farmer? Let's see who got the worst one.",
+  "title": "WHAT DID",
+  "title2": "YOU GET?",
+  "keep": true,
+  "spot": "map",
+  "cta": [
+   "KING",
+   "KNIGHT",
+   "TOILETS"
+  ],
+  "chars": [
+   {
+    "who": "king",
+    "x": 260
+   },
+   {
+    "who": "knight",
+    "x": 540,
+    "plume": [
+     232,
+     72,
+     64
+    ]
+   },
+   {
+    "who": "peasant",
+    "x": 820
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "And remember your color. Red, blue, yellow, or green. It will matter very soon.",
+  "title": "YOUR COLOR",
+  "spot": "map",
+  "cta": [
+   "RED",
+   "BLUE",
+   "YELLOW",
+   "GREEN"
+  ],
+  "props": [
+   {
+    "what": "shield",
+    "x": 540,
+    "y": 1150,
+    "s": 1.6
+   }
+  ],
+  "pill": "IT WILL MATTER SOON",
+  "follow": "FOLLOW SO YOU DON'T MISS IT"
+ }
+]

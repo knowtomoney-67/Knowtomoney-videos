@@ -1,0 +1,291 @@
+[
+ {
+  "scene": "hook",
+  "t": "In the Middle Ages, animals were put on trial. Like, real trials. With lawyers.",
+  "title": "ANIMALS ON TRIAL",
+  "chars": [
+   {
+    "who": "pig",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "And this is not a joke.",
+  "title": "ANIMALS ON TRIAL",
+  "keep": true,
+  "stamp": [
+   "TRUE STORY",
+   "g"
+  ],
+  "chars": [
+   {
+    "who": "pig",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "falaise",
+  "t": "Falaise, France, thirteen eighty six. A pig attacked a small child.",
+  "pill": "FALAISE, FRANCE, 1386",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "pig",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "falaise",
+  "t": "So the town did what towns did back then. They took the pig to court.",
+  "pill": "THE PIG GOES TO COURT",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "pig",
+    "x": 640
+   },
+   {
+    "who": "king",
+    "pose": "stand",
+    "x": 330,
+    "label": "JUDGE"
+   }
+  ]
+ },
+ {
+  "scene": "trial",
+  "t": "There was a judge, there were lawyers, and there was a verdict.",
+  "checks": [
+   "JUDGE",
+   "LAWYERS",
+   "VERDICT"
+  ],
+  "spot": "red",
+  "chars": [
+   {
+    "who": "pig",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "trial",
+  "t": "Guilty.",
+  "big": "GUILTY",
+  "big_col": "r",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "pig",
+    "x": 540,
+    "wiggle": true
+   }
+  ]
+ },
+ {
+  "scene": "clothes",
+  "t": "And here's the strangest part. For the punishment, the pig was dressed in human clothes.",
+  "pill": "DRESSED IN HUMAN CLOTHES",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "pig",
+    "x": 540
+   }
+  ],
+  "big": "?!",
+  "big_size": 160
+ },
+ {
+  "scene": "clothes",
+  "t": "The whole town came to watch.",
+  "pill": "THE WHOLE TOWN WATCHED",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 200
+   },
+   {
+    "who": "lady",
+    "pose": "stand",
+    "x": 400
+   },
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 620
+   },
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 840
+   }
+  ]
+ },
+ {
+  "scene": "receipt",
+  "t": "We even still have the receipt. The executioner was paid, and he got money for a new pair of gloves.",
+  "pill": "THE RECEIPT STILL EXISTS",
+  "props": [
+   {
+    "what": "book",
+    "x": 540,
+    "s": 1.4
+   }
+  ],
+  "stat": [
+   "EXTRA PAY",
+   "NEW GLOVES"
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "receipt",
+  "t": "And jailers charged the same daily price for a pig prisoner as for a human one.",
+  "pill": "SAME PRICE AS A HUMAN",
+  "chars": [
+   {
+    "who": "pig",
+    "x": 380
+   },
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 720
+   }
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "rats",
+  "t": "Pigs weren't the only defendants. In the early fifteen hundreds, the town of Autun took its rats to court.",
+  "pill": "AUTUN, EARLY 1500s",
+  "chars": [
+   {
+    "who": "rat",
+    "x": 360
+   },
+   {
+    "who": "rat",
+    "x": 560
+   },
+   {
+    "who": "rat",
+    "x": 760
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "rats",
+  "t": "The charge? Eating the barley.",
+  "pill": "CHARGE: EATING BARLEY",
+  "props": [
+   {
+    "what": "sack",
+    "x": 540,
+    "label": "BARLEY"
+   }
+  ],
+  "chars": [
+   {
+    "who": "rat",
+    "x": 300
+   },
+   {
+    "who": "rat",
+    "x": 800
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "rats",
+  "t": "On the day of the trial, the rats did not show up.",
+  "pill": "THE RATS DIDN'T SHOW UP",
+  "spot": "green",
+  "big": "?",
+  "big_size": 200
+ },
+ {
+  "scene": "lawyer",
+  "t": "Their lawyer, Bartholomew Chassenée, had a brilliant defense.",
+  "pill": "LAWYER: CHASSENÉE",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 360,
+    "label": "LAWYER"
+   },
+   {
+    "who": "rat",
+    "x": 720
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "lawyer",
+  "t": "The rats could not come to court, he argued, because the town was full of dangerous cats.",
+  "pill": "TOO MANY CATS",
+  "stamp": [
+   "NOT GUILTY?",
+   "y"
+  ],
+  "chars": [
+   {
+    "who": "rat",
+    "x": 540,
+    "wiggle": true
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "cta",
+  "t": "So you're the judge. The pig: guilty or not guilty?",
+  "title": "YOU ARE THE JUDGE",
+  "cta": [
+   "GUILTY",
+   "NOT GUILTY"
+  ],
+  "chars": [
+   {
+    "who": "pig",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Vote in the comments, and follow for a new medieval fact every day.",
+  "title": "YOU ARE THE JUDGE",
+  "keep": true,
+  "follow": "FOLLOW: 1 MEDIEVAL FACT A DAY",
+  "chars": [
+   {
+    "who": "pig",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Tomorrow: the famous torture device that never existed.",
+  "title": "TOMORROW",
+  "pill": "A FAKE TORTURE DEVICE",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand"
+   }
+  ]
+ }
+]

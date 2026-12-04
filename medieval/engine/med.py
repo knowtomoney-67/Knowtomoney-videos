@@ -58,11 +58,13 @@ def crown(v):
 
 
 def hood(v):
-    box(v, 0, 5, -1, 3, 14, 17, (110, 80, 50))
-    box(v, 1, 4, 1, 3, 11, 14, (110, 80, 50))
-    box(v, 1, 4, 0, 1, 11, 14, (110, 80, 50))
+    H = (110, 80, 50)
+    box(v, 0, 5, -1, 0, 10, 17, H)      # back
+    box(v, 0, 1, -1, 2, 10, 17, H)      # sides
+    box(v, 4, 5, -1, 2, 10, 17, H)
+    box(v, 1, 4, -1, 2, 15, 17, H)      # top
+    box(v, 1, 4, 0, 2, 11, 15, SKIN)
     v[(1, 1, 13)] = DARK; v[(3, 1, 13)] = DARK
-    box(v, 1, 4, 1, 2, 12, 15, SKIN); v[(1, 1, 13)] = DARK; v[(3, 1, 13)] = DARK
 
 
 def horns(v):
@@ -125,7 +127,7 @@ def csprite(who, pose="stand", leg=0, **kw):
 
 
 # ---------- props (2D) ----------
-def prop(ui, what, x, y, s=1.0, t=1.0):
+def prop(ui, what, x, y, s=1.0, t=1.0, LBL=None):
     d = ImageDraw.Draw(ui)
     k = s
     if what == "castle":
@@ -165,7 +167,7 @@ def prop(ui, what, x, y, s=1.0, t=1.0):
     elif what == "sack":
         d.ellipse([x - 90 * k, y - 170 * k, x + 90 * k, y], fill=(200, 170, 120, 255), outline=(130, 100, 60, 255), width=5)
         d.rectangle([x - 30 * k, y - 190 * k, x + 30 * k, y - 160 * k], fill=(160, 130, 80, 255))
-        d.text((x, y - 85 * k), "PEPPER", font=font(int(34 * k)), fill=(90, 60, 30, 255), anchor="mm")
+        d.text((x, y - 85 * k), LBL or "PEPPER", font=font(int(34 * k)), fill=(90, 60, 30, 255), anchor="mm")
     elif what == "shield":
         cols = [KC["red"], KC["blue"], KC["yellow"], KC["green"]]
         w, h = 160 * k, 200 * k
@@ -197,6 +199,19 @@ def prop(ui, what, x, y, s=1.0, t=1.0):
         for n in range(6):
             yy = y - 30 * k - n * 45 * k
             d.line([(x - 16 * k + n * 2.5 * k, yy), (x + 16 * k - n * 2.5 * k, yy - 20 * k)], fill=(190, 180, 160, 255), width=3)
+    elif what == "globe":
+        r = 150 * k
+        d.ellipse([x - r + 8, y - 2 * r + 14, x + r + 8, y + 14], fill=(0, 0, 0, 70))
+        d.ellipse([x - r, y - 2 * r, x + r, y], fill=(70, 150, 230, 255), outline=(30, 46, 74, 255), width=8)
+        for (ox, oy, rw, rh) in ((-60, -220, 70, 50), (40, -150, 80, 60), (-40, -90, 50, 35), (70, -240, 40, 30)):
+            d.ellipse([x + ox * k - rw * k, y + oy * k - rh * k, x + ox * k + rw * k, y + oy * k + rh * k], fill=(90, 190, 100, 255))
+        d.ellipse([x - r * 0.55, y - 1.8 * r, x - r * 0.15, y - 1.5 * r], fill=(255, 255, 255, 110))
+    elif what == "orb":
+        r = 70 * k
+        d.ellipse([x - r, y - 2 * r, x + r, y], fill=(236, 186, 40, 255), outline=(150, 100, 20, 255), width=6)
+        d.line([(x - r, y - r), (x + r, y - r)], fill=(150, 100, 20, 255), width=6)
+        d.line([(x, y - 2 * r), (x, y - 2 * r - 50 * k)], fill=(236, 186, 40, 255), width=int(14 * k))
+        d.line([(x - 25 * k, y - 2 * r - 30 * k), (x + 25 * k, y - 2 * r - 30 * k)], fill=(236, 186, 40, 255), width=int(14 * k))
     elif what == "pot":
         d.ellipse([x - 120 * k, y - 160 * k, x + 120 * k, y], fill=(60, 60, 66, 255))
         d.ellipse([x - 110 * k, y - 170 * k, x + 110 * k, y - 130 * k], fill=(200, 150, 80, 255))
@@ -283,7 +298,7 @@ def frame(t):
         pill(ui, l["pill2"], mid, 345 if not l.get("title") else 450, bg=COLS["y"], size=38, t=(lt - 0.3) / 0.3)
     # props
     for pr in l.get("props", []):
-        prop(ui, pr["what"], pr.get("x", mid), pr.get("y", GY), pr.get("s", 1.0), t=st)
+        prop(ui, pr["what"], pr.get("x", mid), pr.get("y", GY), pr.get("s", 1.0), t=st, LBL=pr.get("label"))
     # characters
     chars = l.get("chars", [])
     n = len(chars)

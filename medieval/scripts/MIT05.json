@@ -1,0 +1,448 @@
+[
+ {
+  "scene": "calm",
+  "t": "This is a peaceful little village. Remember it. Because in ten seconds, it will look very different.",
+  "title": "A PEACEFUL VILLAGE",
+  "spot": "green",
+  "zoom": 0.7,
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 300
+   },
+   {
+    "who": "pig",
+    "x": 560
+   },
+   {
+    "who": "lady",
+    "pose": "stand",
+    "x": 820
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "calm",
+  "t": "The farmers are working, the pigs are fat, the bread is fresh.",
+  "pill": "EVERYTHING IS FINE",
+  "spot": "green",
+  "zoom": 0.7,
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "walk",
+    "move": [
+     200,
+     700
+    ]
+   },
+   {
+    "who": "pig",
+    "x": 850
+   }
+  ],
+  "props": [
+   {
+    "what": "bread",
+    "x": 540,
+    "y": 1330
+   }
+  ]
+ },
+ {
+  "scene": "shadow",
+  "t": "But then, a shadow moves over the fields.",
+  "pill": "A SHADOW...",
+  "tint": "b",
+  "spot": "green",
+  "zoom": 0.7,
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 540
+   }
+  ],
+  "big": "?",
+  "big_size": 220,
+  "props": []
+ },
+ {
+  "scene": "dragon",
+  "t": "A dragon!",
+  "big": "DRAGON!",
+  "big_col": "r",
+  "tint": "r",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "dragon",
+    "x": 540,
+    "y": 1050,
+    "jump": true
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "dragon",
+  "t": "It burns the first farm in a single breath.",
+  "pill": "THE FIRST FARM IS GONE",
+  "tint": "r",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "dragon",
+    "x": 380,
+    "y": 1000
+   }
+  ],
+  "props": [
+   {
+    "what": "fire",
+    "x": 720,
+    "y": 1240,
+    "s": 1.4
+   },
+   {
+    "what": "fire",
+    "x": 900,
+    "y": 1300
+   }
+  ]
+ },
+ {
+  "scene": "panic",
+  "t": "People run in every direction. The pigs run faster.",
+  "pill": "PANIC!",
+  "tint": "r",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "run",
+    "move": [
+     100,
+     900
+    ]
+   },
+   {
+    "who": "lady",
+    "pose": "run",
+    "move": [
+     300,
+     1000
+    ]
+   },
+   {
+    "who": "pig",
+    "move": [
+     0,
+     1100
+    ]
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "panic",
+  "t": "The dragon circles the village. It is looking for something.",
+  "pill": "IT'S LOOKING FOR SOMETHING",
+  "tint": "r",
+  "spot": "map",
+  "chars": [
+   {
+    "who": "dragon",
+    "move": [
+     150,
+     930
+    ],
+    "y": 900
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "gold",
+  "t": "The village treasure. A chest full of gold, hidden in the church.",
+  "pill": "THE VILLAGE TREASURE",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "chest",
+    "x": 540,
+    "s": 1.6
+   }
+  ]
+ },
+ {
+  "scene": "gold",
+  "t": "Every dragon loves gold. And if it finds this chest, the village loses everything.",
+  "pill": "DRAGONS LOVE GOLD",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "chest",
+    "x": 540,
+    "s": 1.6
+   }
+  ],
+  "stamp": [
+   "DANGER",
+   "r"
+  ]
+ },
+ {
+  "scene": "knight",
+  "t": "Only one knight is left in the village. Sir Green.",
+  "title": "SIR GREEN",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "plume": [
+     60,
+     176,
+     84
+    ],
+    "label": "SIR GREEN"
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "knight",
+  "t": "He has a sword, a shield, and absolutely no plan.",
+  "checks": [
+   "SWORD",
+   "SHIELD",
+   "PLAN?"
+  ],
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "plume": [
+     60,
+     176,
+     84
+    ]
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "knight",
+  "t": "His armor is a little too big, and his horse ran away this morning.",
+  "pill": "HORSE: RAN AWAY",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "x": 330,
+    "plume": [
+     60,
+     176,
+     84
+    ]
+   },
+   {
+    "who": "horse",
+    "move": [
+     600,
+     1100
+    ]
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "face",
+  "t": "The dragon lands right in front of him.",
+  "tint": "r",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "x": 260,
+    "plume": [
+     60,
+     176,
+     84
+    ]
+   },
+   {
+    "who": "dragon",
+    "x": 720,
+    "y": 1180
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "face",
+  "t": "The dragon looks at the knight. The knight looks at the dragon.",
+  "tint": "r",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "x": 260,
+    "plume": [
+     60,
+     176,
+     84
+    ]
+   },
+   {
+    "who": "dragon",
+    "x": 720,
+    "y": 1180
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "face",
+  "t": "Smoke. Silence. Nobody moves.",
+  "big": "...",
+  "big_size": 200,
+  "tint": "r",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "x": 260,
+    "plume": [
+     60,
+     176,
+     84
+    ]
+   },
+   {
+    "who": "dragon",
+    "x": 720,
+    "y": 1180
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "choice",
+  "t": "Now it's your turn. Should Sir Green fight the dragon, or flee with the village?",
+  "title": "FIGHT OR FLEE?",
+  "cta": [
+   "FIGHT",
+   "FLEE"
+  ],
+  "tint": "r",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "x": 260,
+    "plume": [
+     60,
+     176,
+     84
+    ]
+   },
+   {
+    "who": "dragon",
+    "x": 720,
+    "y": 1180
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "choice",
+  "t": "Fight, and Sir Green raises his sword. Flee, and he grabs the treasure and runs.",
+  "title": "FIGHT OR FLEE?",
+  "keep": true,
+  "cta": [
+   "FIGHT",
+   "FLEE"
+  ],
+  "tint": "r",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "up",
+    "x": 260,
+    "plume": [
+     60,
+     176,
+     84
+    ]
+   },
+   {
+    "who": "dragon",
+    "x": 720,
+    "y": 1180
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "choice",
+  "t": "Comment fight or flee. The majority decides what happens in part two.",
+  "title": "FIGHT OR FLEE?",
+  "keep": true,
+  "pill": "YOU DECIDE PART 2",
+  "cta": [
+   "FIGHT",
+   "FLEE"
+  ],
+  "tint": "r",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "x": 260,
+    "plume": [
+     60,
+     176,
+     84
+    ]
+   },
+   {
+    "who": "dragon",
+    "x": 720,
+    "y": 1180
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": "choice",
+  "t": "And choose wisely. Sir Green is counting on you.",
+  "title": "FIGHT OR FLEE?",
+  "keep": true,
+  "follow": "FOLLOW FOR PART 2",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "plume": [
+     60,
+     176,
+     84
+    ]
+   }
+  ],
+  "props": []
+ }
+]

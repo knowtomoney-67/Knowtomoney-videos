@@ -1,0 +1,243 @@
+[
+ {
+  "scene": "hook",
+  "t": "Medieval people thought the Earth was flat. Everybody knows that.",
+  "title": "FLAT EARTH?",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand"
+   }
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "Except it's not true. At all.",
+  "title": "FLAT EARTH?",
+  "keep": true,
+  "stamp": [
+   "MYTH",
+   "r"
+  ],
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand"
+   }
+  ]
+ },
+ {
+  "scene": "greeks",
+  "t": "Ancient Greek scholars already knew the Earth was a sphere, centuries before the Middle Ages.",
+  "pill": "ANCIENT GREEKS: SPHERE",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "globe",
+    "x": 540,
+    "y": 1150
+   }
+  ]
+ },
+ {
+  "scene": "greeks",
+  "t": "And medieval scholars kept that knowledge alive.",
+  "pill": "KNOWLEDGE KEPT ALIVE",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 360
+   }
+  ],
+  "props": [
+   {
+    "what": "book",
+    "x": 720
+   }
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "bede",
+  "t": "The English monk Bede wrote about a round Earth around the year seven hundred.",
+  "pill": "BEDE, ~700 AD",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 360
+   }
+  ],
+  "props": [
+   {
+    "what": "book",
+    "x": 720
+   }
+  ],
+  "spot": "blue"
+ },
+ {
+  "scene": "book",
+  "t": "Around twelve thirty, a scholar named Sacrobosco wrote a book called The Sphere of the World.",
+  "pill": "SACROBOSCO, ~1230",
+  "pill2": "\"THE SPHERE OF THE WORLD\"",
+  "props": [
+   {
+    "what": "book",
+    "x": 540,
+    "s": 1.6
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "book",
+  "t": "It became a standard textbook at universities for hundreds of years.",
+  "pill": "UNIVERSITY TEXTBOOK",
+  "stat": [
+   "IN USE FOR",
+   "~400 YEARS"
+  ],
+  "props": [
+   {
+    "what": "book",
+    "x": 540,
+    "s": 1.6
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "kings",
+  "t": "Even kings showed it. The golden orb they held at their crowning stood for the world. And it's round.",
+  "pill": "THE ROYAL ORB",
+  "chars": [
+   {
+    "who": "king",
+    "pose": "up"
+   }
+  ],
+  "spot": "red",
+  "props": [
+   {
+    "what": "orb",
+    "x": 800,
+    "y": 1100
+   }
+  ]
+ },
+ {
+  "scene": "columbus",
+  "t": "So what about Columbus? People argued with him about the size of the Earth, not its shape.",
+  "pill": "SIZE, NOT SHAPE",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "x": 360,
+    "plume": [
+     60,
+     124,
+     232
+    ]
+   },
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 720
+   }
+  ],
+  "spot": "map"
+ },
+ {
+  "scene": "columbus",
+  "t": "And Columbus was the one who got it wrong. He thought the Earth was much smaller.",
+  "pill": "COLUMBUS WAS WRONG",
+  "stamp": [
+   "TOO SMALL",
+   "r"
+  ],
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "plume": [
+     60,
+     124,
+     232
+    ]
+   }
+  ],
+  "spot": "map"
+ },
+ {
+  "scene": "myth",
+  "t": "So where does the myth come from? Largely from the eighteen hundreds.",
+  "title": "WHERE IS IT FROM?",
+  "spot": "yellow"
+ },
+ {
+  "scene": "myth",
+  "t": "In eighteen twenty eight, writer Washington Irving published a dramatic Columbus biography, mixing facts with fiction.",
+  "pill": "WASHINGTON IRVING, 1828",
+  "props": [
+   {
+    "what": "book",
+    "x": 540,
+    "s": 1.4
+   }
+  ],
+  "stamp": [
+   "FICTION",
+   "r"
+  ],
+  "stamp_y": 760,
+  "spot": "yellow"
+ },
+ {
+  "scene": "myth",
+  "t": "Later writers loved the story. And the myth stuck.",
+  "pill": "THE MYTH STUCK",
+  "spot": "yellow"
+ },
+ {
+  "scene": "cta",
+  "t": "Did you believe the flat Earth myth? Be honest in the comments.",
+  "title": "DID YOU BELIEVE IT?",
+  "cta": [
+   "YES",
+   "NO"
+  ],
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand"
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Follow for a new medieval fact every day.",
+  "title": "DID YOU BELIEVE IT?",
+  "keep": true,
+  "follow": "FOLLOW: 1 MEDIEVAL FACT A DAY",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "up"
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Tomorrow: the day animals were put on trial.",
+  "title": "TOMORROW",
+  "pill": "ANIMALS ON TRIAL",
+  "chars": [
+   {
+    "who": "pig"
+   }
+  ]
+ }
+]

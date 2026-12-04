@@ -1,0 +1,266 @@
+[
+ {
+  "scene": "hook",
+  "t": "This is the most famous torture device of the Middle Ages. There's just one problem.",
+  "title": "THE IRON MAIDEN",
+  "props": [
+   {
+    "what": "maiden",
+    "x": 540,
+    "s": 1.4
+   }
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "It probably never existed in the Middle Ages.",
+  "title": "THE IRON MAIDEN",
+  "keep": true,
+  "props": [
+   {
+    "what": "maiden",
+    "x": 540,
+    "s": 1.4
+   }
+  ],
+  "stamp": [
+   "FAKE",
+   "r"
+  ]
+ },
+ {
+  "scene": "what",
+  "t": "The story goes like this: an iron cabinet shaped like a woman, with a hinged door.",
+  "pill": "THE LEGEND",
+  "props": [
+   {
+    "what": "maiden",
+    "x": 540,
+    "s": 1.4
+   }
+  ],
+  "spot": "blue"
+ },
+ {
+  "scene": "what",
+  "t": "It shows up in movies, games, and torture museums all over the world.",
+  "checks": [
+   "MOVIES",
+   "GAMES",
+   "MUSEUMS"
+  ],
+  "props": [
+   {
+    "what": "maiden",
+    "x": 540,
+    "s": 1.4
+   }
+  ],
+  "spot": "blue"
+ },
+ {
+  "scene": "evidence",
+  "t": "But historians have found no evidence of an iron maiden from the actual Middle Ages.",
+  "pill": "MEDIEVAL EVIDENCE",
+  "stat": [
+   "SOURCES FOUND",
+   "0"
+  ],
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 360
+   }
+  ],
+  "props": [
+   {
+    "what": "book",
+    "x": 720
+   }
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "origin",
+  "t": "So where does it come from? Germany, seventeen ninety three.",
+  "title": "WHERE IS IT FROM?",
+  "pill": "GERMANY, 1793",
+  "spot": "green"
+ },
+ {
+  "scene": "origin",
+  "t": "A writer named Johann Philipp Siebenkees published a dramatic story about it.",
+  "pill": "J. P. SIEBENKEES",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 360
+   }
+  ],
+  "props": [
+   {
+    "what": "book",
+    "x": 720
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "origin",
+  "t": "He claimed a coin forger in Nuremberg was executed with one, back in fifteen fifteen.",
+  "pill": "\"NUREMBERG, 1515\"",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 360
+   }
+  ],
+  "props": [
+   {
+    "what": "coins",
+    "x": 720
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "origin",
+  "t": "Many historians believe he simply made it up.",
+  "stamp": [
+   "MADE UP?",
+   "r"
+  ],
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand"
+   }
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "built",
+  "t": "Then, in the eighteen hundreds, people started building iron maidens and putting them in museums.",
+  "pill": "BUILT IN THE 1800s",
+  "props": [
+   {
+    "what": "maiden",
+    "x": 330,
+    "s": 1.0
+   },
+   {
+    "what": "maiden",
+    "x": 540,
+    "s": 1.0
+   },
+   {
+    "what": "maiden",
+    "x": 750,
+    "s": 1.0
+   }
+  ],
+  "spot": "red"
+ },
+ {
+  "scene": "built",
+  "t": "The famous iron maiden of Nuremberg was destroyed in the Second World War. And by then, historians already doubted it was medieval.",
+  "pill": "THE NUREMBERG MAIDEN",
+  "props": [
+   {
+    "what": "maiden",
+    "x": 540,
+    "s": 1.4
+   }
+  ],
+  "stamp": [
+   "NOT MEDIEVAL",
+   "r"
+  ],
+  "spot": "red"
+ },
+ {
+  "scene": "real",
+  "t": "The real thing may have been much less dramatic. A cloak of shame, a wooden barrel people had to wear in public.",
+  "pill": "THE CLOAK OF SHAME",
+  "props": [
+   {
+    "what": "barrel",
+    "x": 540,
+    "s": 1.4
+   }
+  ],
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 260
+   },
+   {
+    "who": "lady",
+    "pose": "stand",
+    "x": 820
+   }
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "real",
+  "t": "Embarrassing? Yes. Spiky? No.",
+  "big": "NO SPIKES",
+  "big_col": "g",
+  "props": [
+   {
+    "what": "barrel",
+    "x": 540,
+    "s": 1.4
+   }
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "cta",
+  "t": "Did you think the iron maiden was real? Tell me in the comments.",
+  "title": "DID YOU KNOW?",
+  "cta": [
+   "I KNEW IT",
+   "NO IDEA"
+  ],
+  "props": [
+   {
+    "what": "maiden",
+    "x": 540,
+    "s": 1.0
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Follow for a new medieval fact every day.",
+  "title": "DID YOU KNOW?",
+  "keep": true,
+  "follow": "FOLLOW: 1 MEDIEVAL FACT A DAY",
+  "props": [
+   {
+    "what": "maiden",
+    "x": 540,
+    "s": 1.0
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Tomorrow: how long did it take to build a castle?",
+  "title": "TOMORROW",
+  "pill": "HOW LONG TO BUILD A CASTLE?",
+  "props": [
+   {
+    "what": "castle",
+    "x": 540,
+    "y": 1180
+   }
+  ]
+ }
+]

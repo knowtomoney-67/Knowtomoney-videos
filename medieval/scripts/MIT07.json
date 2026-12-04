@@ -1,0 +1,252 @@
+[
+ {
+  "scene": "hook",
+  "t": "Four colors. Four kingdoms. One island. Which one are you?",
+  "title": "WHICH ONE ARE YOU?",
+  "spot": "map",
+  "cta": [
+   "RED",
+   "BLUE",
+   "YELLOW",
+   "GREEN"
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "Listen carefully, because tomorrow you have to choose for real.",
+  "title": "WHICH ONE ARE YOU?",
+  "keep": true,
+  "pill": "TOMORROW IT GETS REAL",
+  "spot": "map"
+ },
+ {
+  "scene": "red",
+  "t": "Red. You don't wait for anything. You act first and think later.",
+  "title": "RED",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "stand",
+    "plume": [
+     232,
+     72,
+     64
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "red",
+  "t": "If there's a fight, you're already in it.",
+  "pill": "ALWAYS FIRST",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "run",
+    "move": [
+     200,
+     880
+    ],
+    "plume": [
+     232,
+     72,
+     64
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "red",
+  "t": "If anyone on this island starts a war, it's probably Red.",
+  "pill": "FIRST TO FIGHT",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "knight",
+    "pose": "up",
+    "plume": [
+     232,
+     72,
+     64
+    ]
+   }
+  ]
+ },
+ {
+  "scene": "blue",
+  "t": "Blue. You're the clever one. You make plans, and the plans usually work.",
+  "title": "BLUE",
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 360
+   }
+  ],
+  "props": [
+   {
+    "what": "book",
+    "x": 720
+   }
+  ]
+ },
+ {
+  "scene": "blue",
+  "t": "Others fight. You make deals.",
+  "pill": "THE DEAL MAKER",
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "king",
+    "pose": "stand",
+    "x": 360
+   },
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 720
+   }
+  ]
+ },
+ {
+  "scene": "blue",
+  "t": "If two kingdoms ever trade, Blue is probably behind it.",
+  "pill": "MASTER OF TRADE",
+  "spot": "blue",
+  "props": [
+   {
+    "what": "coins",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "yellow",
+  "t": "Yellow. You want more. More gold, more land, more everything.",
+  "title": "YELLOW",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "chest",
+    "x": 540,
+    "s": 1.5
+   }
+  ]
+ },
+ {
+  "scene": "yellow",
+  "t": "And honestly? You usually get it.",
+  "pill": "AMBITIOUS",
+  "spot": "yellow",
+  "chars": [
+   {
+    "who": "lady",
+    "pose": "up",
+    "jump": true
+   }
+  ]
+ },
+ {
+  "scene": "yellow",
+  "t": "If there's treasure on this island, Yellow already knows where it is.",
+  "pill": "TREASURE HUNTER",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "chest",
+    "x": 540,
+    "s": 1.5
+   }
+  ]
+ },
+ {
+  "scene": "green",
+  "t": "Green. Calm. Patient. You build slowly, but nobody can break what you build.",
+  "title": "GREEN",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "archer",
+    "pose": "stand",
+    "x": 400
+   }
+  ],
+  "props": [
+   {
+    "what": "bow",
+    "x": 700
+   }
+  ]
+ },
+ {
+  "scene": "green",
+  "t": "Everyone underestimates you. That's your secret.",
+  "pill": "UNDERESTIMATED",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "archer",
+    "pose": "stand"
+   }
+  ]
+ },
+ {
+  "scene": "green",
+  "t": "Green is the kingdom you never want as your enemy.",
+  "pill": "DON'T MAKE THEM ANGRY",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "archer",
+    "pose": "up"
+   }
+  ]
+ },
+ {
+  "scene": "twist",
+  "t": "But here's the twist. These kingdoms are still empty.",
+  "title": "THE TWIST",
+  "pill": "0 CITIZENS",
+  "spot": "map"
+ },
+ {
+  "scene": "twist",
+  "t": "No people, no houses, no king. What they become is decided by you.",
+  "checks": [
+   "NO PEOPLE",
+   "NO HOUSES",
+   "NO KING"
+  ],
+  "spot": "map"
+ },
+ {
+  "scene": "cta",
+  "t": "Starting tomorrow, you can move into a kingdom with one comment. Only once, and you can never switch.",
+  "title": "STARTS TOMORROW",
+  "pill": "ONE COMMENT. NO SWITCHING.",
+  "spot": "map"
+ },
+ {
+  "scene": "cta",
+  "t": "So think about it tonight. Which color are you? Tell me now, in the comments.",
+  "title": "WHICH COLOR?",
+  "cta": [
+   "RED",
+   "BLUE",
+   "YELLOW",
+   "GREEN"
+  ],
+  "spot": "map"
+ },
+ {
+  "scene": "cta",
+  "t": "And follow, so you don't miss your spot on the island.",
+  "title": "WHICH COLOR?",
+  "keep": true,
+  "follow": "FOLLOW SO YOU DON'T MISS YOUR SPOT",
+  "spot": "map"
+ }
+]

@@ -212,6 +212,21 @@ def prop(ui, what, x, y, s=1.0, t=1.0, LBL=None):
         d.line([(x - r, y - r), (x + r, y - r)], fill=(150, 100, 20, 255), width=6)
         d.line([(x, y - 2 * r), (x, y - 2 * r - 50 * k)], fill=(236, 186, 40, 255), width=int(14 * k))
         d.line([(x - 25 * k, y - 2 * r - 30 * k), (x + 25 * k, y - 2 * r - 30 * k)], fill=(236, 186, 40, 255), width=int(14 * k))
+    elif what == "maiden":
+        w, h = 120 * k, 420 * k
+        d.rounded_rectangle([x - w + 8, y - h + 12, x + w + 8, y + 12], 50, fill=(0, 0, 0, 70))
+        d.rounded_rectangle([x - w, y - h, x + w, y], 50, fill=(110, 116, 128, 255), outline=(50, 54, 62, 255), width=8)
+        d.line([(x, y - h + 20), (x, y - 10)], fill=(60, 64, 72, 255), width=6)
+        d.ellipse([x - 55 * k, y - h + 30 * k, x + 55 * k, y - h + 140 * k], fill=(150, 156, 168, 255), outline=(60, 64, 72, 255), width=5)
+        d.ellipse([x - 25 * k, y - h + 70 * k, x - 12 * k, y - h + 84 * k], fill=(40, 40, 48, 255)); d.ellipse([x + 12 * k, y - h + 70 * k, x + 25 * k, y - h + 84 * k], fill=(40, 40, 48, 255))
+        for n in range(3):
+            d.ellipse([x - w + 16, y - h * 0.7 + n * 110 * k, x - w + 36, y - h * 0.7 + n * 110 * k + 20], fill=(80, 84, 92, 255))
+    elif what == "barrel":
+        d.rounded_rectangle([x - 90 * k, y - 300 * k, x + 90 * k, y - 40 * k], 40, fill=(150, 100, 55, 255), outline=(90, 60, 30, 255), width=6)
+        for yy in (y - 260 * k, y - 170 * k, y - 80 * k):
+            d.line([(x - 90 * k, yy), (x + 90 * k, yy)], fill=(80, 80, 90, 255), width=8)
+        d.ellipse([x - 40 * k, y - 380 * k, x + 40 * k, y - 300 * k], fill=(240, 200, 170, 255), outline=(150, 110, 80, 255), width=3)
+        d.ellipse([x - 20 * k, y - 350 * k, x - 10 * k, y - 340 * k], fill=(40, 40, 48, 255)); d.ellipse([x + 10 * k, y - 350 * k, x + 20 * k, y - 340 * k], fill=(40, 40, 48, 255))
     elif what == "pot":
         d.ellipse([x - 120 * k, y - 160 * k, x + 120 * k, y], fill=(60, 60, 66, 255))
         d.ellipse([x - 110 * k, y - 170 * k, x + 110 * k, y - 130 * k], fill=(200, 150, 80, 255))
@@ -329,7 +344,7 @@ def frame(t):
     if l.get("count"):
         a, b, suf = l["count"]
         k = int(lerp(a, b, ease_out(min(1, lt / max(0.6, (l["end"] - l["start"]) * 0.8)))))
-        big_title(ui, f"{k:,}{suf}", 560, 150, color=COLS["y"], t=1)
+        big_title(ui, (f"{k}" if 1000 <= b <= 2100 else f"{k:,}") + suf, 560, 150, color=COLS["y"], t=1)
     if l.get("checks"):
         its = l["checks"]
         dur = (l["end"] - l["start"]) / len(its)
@@ -370,8 +385,8 @@ def frame(t):
     if l.get("cta"):
         opts = l["cta"]
         for k, s in enumerate(opts):
-            x = mid + (k - (len(opts) - 1) / 2) * 330
-            pill(ui, s, x, 1700, bg={"RED": KC["red"], "BLUE": KC["blue"], "YELLOW": KC["yellow"], "GREEN": KC["green"]}.get(s.upper(), [COLS["g"], COLS["r"], COLS["b"], COLS["y"]][k % 4]), fg=(255, 255, 255), size=52, pad=50, t=(lt - 0.3 - k * 0.15) / 0.3)
+            x = mid + (k - (len(opts) - 1) / 2) * min(330, 980 / len(opts))
+            pill(ui, s, x, 1700, bg={"RED": KC["red"], "BLUE": KC["blue"], "YELLOW": KC["yellow"], "GREEN": KC["green"]}.get(s.upper(), [COLS["g"], COLS["r"], COLS["b"], COLS["y"]][k % 4]), fg=(255, 255, 255), size=52 if len(opts) < 4 else 42, pad=50 if len(opts) < 4 else 22, t=(lt - 0.3 - k * 0.15) / 0.3)
     if l.get("follow"):
         pill(ui, l["follow"], mid, 1810, bg=COLS["y"], size=40, t=(lt - 0.2) / 0.3)
     subtitle(ui, CH, t, y=l.get("sub_y", 1470))

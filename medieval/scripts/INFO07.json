@@ -1,0 +1,19 @@
+[
+ {"scene": "hook", "t": "How long did it take to build a medieval castle? Take a guess before I tell you.", "title": "HOW LONG?", "props": [{"what": "castle", "x": 540, "y": 1200, "s": 1.6}], "cta": ["1 YEAR", "10 YEARS", "50 YEARS"]},
+ {"scene": "hook", "t": "The answer depends on what kind of castle.", "title": "HOW LONG?", "keep": true, "props": [{"what": "castle", "x": 540, "y": 1200, "s": 1.6}]},
+ {"scene": "timber", "t": "The first castles were made of earth and wood. A big mound of dirt, called a motte, with a wooden tower on top.", "pill": "TYPE 1: EARTH + WOOD", "spot": "green", "chars": [{"who": "peasant", "pose": "stand", "x": 300}, {"who": "peasant", "pose": "up", "x": 540}, {"who": "peasant", "pose": "stand", "x": 780}]},
+ {"scene": "timber", "t": "One estimate: fifty men could pile up a mound like that in about six weeks.", "pill": "50 MEN", "stat": ["MOUND BUILT IN", "~6 WEEKS"], "spot": "green", "chars": [{"who": "peasant", "pose": "walk", "move": [150, 900]}, {"who": "peasant", "pose": "walk", "move": [350, 1050]}]},
+ {"scene": "timber", "t": "So a simple castle could stand in just a few months.", "big": "A FEW MONTHS", "big_col": "g", "spot": "green"},
+ {"scene": "stone", "t": "Stone castles were a different story.", "pill": "TYPE 2: STONE", "props": [{"what": "castle", "x": 540, "y": 1200, "s": 1.6}], "spot": "yellow"},
+ {"scene": "stone", "t": "Every block had to be cut by hand and lifted with wooden cranes, powered by people walking inside giant wheels.", "pill": "ALL BY HAND", "chars": [{"who": "peasant", "pose": "up", "x": 380}], "props": [{"what": "trebuchet", "x": 760, "s": 0.8}], "spot": "yellow"},
+ {"scene": "stone", "t": "Most stone castles took somewhere between two and ten years.", "pill": "MOST STONE CASTLES", "stat": ["BUILD TIME", "2 – 10 YEARS"], "props": [{"what": "castle", "x": 540, "y": 1200, "s": 1.6}], "spot": "yellow"},
+ {"scene": "fast", "t": "The speed record? Richard the Lionheart built Château Gaillard in about two years.", "pill": "RICHARD THE LIONHEART", "pill2": "CHÂTEAU GAILLARD", "stat": ["BUILT IN", "~2 YEARS"], "chars": [{"who": "king", "pose": "up", "jump": true}], "spot": "red"},
+ {"scene": "fast", "t": "That took a huge army of workers and a mountain of money.", "pill": "HUGE ARMY OF WORKERS", "props": [{"what": "chest", "x": 760}], "chars": [{"who": "king", "pose": "stand", "x": 360}], "spot": "red"},
+ {"scene": "today", "t": "And here's the crazy part. In France, people are building a castle right now, using only medieval methods.", "title": "RIGHT NOW!", "pill": "GUÉDELON, FRANCE", "props": [{"what": "castle", "x": 540, "y": 1200, "s": 1.6}], "spot": "blue"},
+ {"scene": "today", "t": "It's called Guédelon. The first stone was laid in nineteen ninety seven.", "pill": "FIRST STONE: 1997", "count": [1997, 2026, ""], "spot": "blue"},
+ {"scene": "today", "t": "No power tools. No trucks. Just stone, wood, horses, and around thirty five builders.", "checks": ["NO POWER TOOLS", "NO TRUCKS", "35 BUILDERS"], "chars": [{"who": "horse", "x": 760}, {"who": "peasant", "pose": "stand", "x": 330}], "spot": "blue"},
+ {"scene": "today", "t": "They are still building. Turns out, medieval building is slow.", "big": "STILL BUILDING", "big_col": "y", "spot": "blue"},
+ {"scene": "cta", "t": "Would you work on a medieval castle for a year? Tell me in the comments.", "title": "WOULD YOU HELP?", "cta": ["YES!", "NO WAY"], "props": [{"what": "castle", "x": 540, "y": 1200, "s": 1.6}]},
+ {"scene": "cta", "t": "Follow for a new medieval fact every day.", "title": "WOULD YOU HELP?", "keep": true, "follow": "FOLLOW: 1 MEDIEVAL FACT A DAY", "props": [{"what": "castle", "x": 540, "y": 1200, "s": 1.6}]},
+ {"scene": "cta", "t": "Tomorrow: how a little boy became a knight.", "title": "TOMORROW", "pill": "HOW TO BECOME A KNIGHT", "chars": [{"who": "knight", "pose": "stand"}]}
+]

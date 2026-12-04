@@ -1,0 +1,16 @@
+[
+{"scene":"hook","t":"In medieval England, the king could order you to practice archery. By law.","title":"ARCHERY BY LAW","chars":[{"who":"archer","x":540}]},
+{"scene":"hook","t":"And playing football instead could land you in prison.","title":"ARCHERY BY LAW","keep":true,"big":"NO FOOTBALL!","big_col":"y","chars":[{"who":"archer","x":540}]},
+{"scene":"why","t":"Why? Because English archers were winning battles. At Crecy in thirteen forty six, the longbow was a huge advantage.","pill":"CRECY, 1346","spot":"red","chars":[{"who":"archer","x":360},{"who":"knight","pose":"stand","x":720}]},
+{"scene":"why","t":"But a longbow was taller than a man and very hard to pull. You needed years of training, starting young.","stat":["LONGBOW","~6 FEET TALL"],"spot":"red","props":[{"what":"bow","x":540,"s":1.4}]},
+{"scene":"law","t":"In the thirteen sixties, King Edward the Third complained that archery was almost forgotten.","pill":"KING EDWARD III","spot":"yellow","chars":[{"who":"king","pose":"stand","x":540}]},
+{"scene":"law","t":"So he ordered: on holidays, every able-bodied man must practice with bow and arrow.","pill":"PRACTICE ON HOLIDAYS","spot":"yellow","chars":[{"who":"archer","x":360},{"who":"peasant","pose":"stand","x":720}]},
+{"scene":"law","t":"And he banned other games, under penalty of prison. Football, handball, throwing stones, even cockfighting.","checks":["FOOTBALL","HANDBALL","STONES"],"spot":"yellow"},
+{"scene":"later","t":"Later kings kept the idea going. In fifteen forty one, Henry the Eighth passed a big law to protect archery.","pill":"HENRY VIII, 1541","spot":"blue","chars":[{"who":"king","pose":"stand","x":540}]},
+{"scene":"later","t":"It even banned all sports on Christmas Day. Except archery.","big":"XMAS = ARCHERY","big_col":"y","spot":"blue","chars":[{"who":"archer","x":540}]},
+{"scene":"myth","t":"You may have heard that this law is still in force today. It's not.","pill":"STILL THE LAW?","spot":"green"},
+{"scene":"myth","t":"Most of it was repealed in eighteen forty five, and the rest in nineteen sixty.","stat":["FULLY REPEALED","1960"],"spot":"green"},
+{"scene":"myth","t":"And football? It survived every single ban.","pill":"FOOTBALL WON","spot":"map"},
+{"scene":"cta","t":"Archery or football: which would you choose? Tell me in the comments.","title":"WHICH ONE?","title_size":100,"cta":["ARCHERY","FOOTBALL"],"chars":[{"who":"archer","x":540}]},
+{"scene":"cta","t":"Follow for a new medieval fact every day. And merry Christmas from the island.","title":"MERRY CHRISTMAS","title_size":92,"follow":"FOLLOW: 1 MEDIEVAL FACT A DAY","chars":[{"who":"archer","x":360},{"who":"king","pose":"stand","x":720}]}
+]

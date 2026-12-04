@@ -1,0 +1,193 @@
+[
+ {
+  "scene": "hook",
+  "t": "Before printing, every single book was copied by hand. Letter by letter.",
+  "title": "BOOKS BY HAND",
+  "props": [
+   {
+    "what": "book",
+    "x": 540,
+    "s": 1.5
+   }
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "So how long did one book take? And what was it made of?",
+  "title": "BOOKS BY HAND",
+  "keep": true,
+  "big": "HOW LONG?",
+  "big_col": "y",
+  "props": [
+   {
+    "what": "book",
+    "x": 540,
+    "s": 1.5
+   }
+  ]
+ },
+ {
+  "scene": "skin",
+  "t": "First, no paper. Most medieval books were written on parchment. That's animal skin.",
+  "pill": "PARCHMENT = SKIN",
+  "spot": "green",
+  "props": [
+   {
+    "what": "book",
+    "x": 540,
+    "s": 1.3
+   }
+  ]
+ },
+ {
+  "scene": "skin",
+  "t": "Calves, sheep or goats. The skin was soaked, scraped and stretched for days.",
+  "checks": [
+   "CALF",
+   "SHEEP",
+   "GOAT"
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "skin",
+  "t": "One famous giant Bible, the Codex Amiatinus, has more than two thousand pages.",
+  "pill": "CODEX AMIATINUS",
+  "spot": "green",
+  "props": [
+   {
+    "what": "book",
+    "x": 540,
+    "s": 1.3
+   }
+  ]
+ },
+ {
+  "scene": "skin",
+  "t": "Experts estimate it needed the skins of around five hundred animals.",
+  "stat": [
+   "ANIMALS FOR ONE BIBLE",
+   "~500"
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "scribe",
+  "t": "Then the scribe started writing. With a feather quill, and ink he often mixed himself.",
+  "pill": "QUILL + INK",
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "scribe",
+  "t": "A complete Bible could take one scribe more than a year.",
+  "stat": [
+   "ONE BIBLE",
+   "1+ YEAR"
+  ],
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "scribe",
+  "t": "Scribes even wrote complaints in the margins. One said writing was the hardest craft of all: bent neck, hours every day.",
+  "pill": "\"THE HARDEST CRAFT\"",
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "scribe",
+  "t": "And when parchment ran out, they sometimes scraped off old books and wrote over them.",
+  "pill": "RECYCLED BOOKS",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "book",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "price",
+  "t": "Books were so valuable that some libraries chained them to the shelves, so nobody could steal them.",
+  "big": "CHAINED!",
+  "big_col": "y",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "coins",
+    "x": 380
+   },
+   {
+    "what": "book",
+    "x": 700
+   }
+  ]
+ },
+ {
+  "scene": "print",
+  "t": "Then, around fourteen fifty, Gutenberg's printing press changed everything.",
+  "pill": "PRINTING, ~1450",
+  "spot": "map"
+ },
+ {
+  "scene": "cta",
+  "t": "Could you copy a whole book by hand? Tell me in the comments.",
+  "title": "COULD YOU?",
+  "title_size": 100,
+  "cta": [
+   "YES",
+   "NEVER"
+  ],
+  "props": [
+   {
+    "what": "book",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Follow for a new medieval fact every day.",
+  "title": "COULD YOU?",
+  "title_size": 100,
+  "keep": true,
+  "follow": "FOLLOW: 1 MEDIEVAL FACT A DAY",
+  "props": [
+   {
+    "what": "book",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Tomorrow: how much did a knight's warhorse cost?",
+  "title": "TOMORROW",
+  "pill": "WARHORSE PRICE",
+  "chars": [
+   {
+    "who": "horse",
+    "x": 540
+   }
+  ]
+ }
+]

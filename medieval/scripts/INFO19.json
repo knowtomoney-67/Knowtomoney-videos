@@ -1,0 +1,17 @@
+[
+{"scene":"hook","t":"A knight's most expensive weapon wasn't his sword or his armor. It was his horse.","title":"WARHORSE PRICE","chars":[{"who":"horse","x":540}]},
+{"scene":"hook","t":"The best warhorses cost an absolute fortune.","title":"WARHORSE PRICE","keep":true,"big":"A FORTUNE","big_col":"y","chars":[{"who":"horse","x":540}]},
+{"scene":"name","t":"The top warhorse was called a destrier. Strong, fast, and trained for battle.","pill":"THE DESTRIER","spot":"red","chars":[{"who":"horse","x":540}]},
+{"scene":"price","t":"In England, around the year thirteen hundred, a top destrier could cost up to eighty pounds.","stat":["TOP WARHORSE, ~1300","£80"],"spot":"yellow","chars":[{"who":"horse","x":540}]},
+{"scene":"price","t":"A simple farm horse? About ten to twenty shillings. One pound or less.","stat":["FARM HORSE","£1 OR LESS"],"spot":"yellow","chars":[{"who":"peasant","pose":"stand","x":540}]},
+{"scene":"price","t":"So one warhorse could cost as much as eighty farm horses. Or more.","big":"80 FARM HORSES","big_col":"y","spot":"yellow","props":[{"what":"coins","x":540}]},
+{"scene":"price","t":"In thirteen thirty nine, an English earl lost a single destrier valued at one hundred pounds.","pill":"1339: £100 HORSE","spot":"yellow","chars":[{"who":"king","pose":"stand","x":360},{"who":"horse","x":720}]},
+{"scene":"care","t":"And that was just the price. Feeding it meant huge amounts of oats, every day.","pill":"TONS OF OATS","spot":"green","props":[{"what":"sack","x":540,"label":"OATS"}]},
+{"scene":"care","t":"Knights didn't even ride their destrier to battle. They rode a cheaper horse to keep it fresh.","pill":"KEEP IT FRESH","spot":"green","chars":[{"who":"knight","pose":"stand","x":360},{"who":"horse","x":720}]},
+{"scene":"care","t":"A squire led the warhorse by his side. Only right before the fight did the knight switch horses.","checks":["SQUIRE LEADS","SWITCH BEFORE BATTLE"],"spot":"green"},
+{"scene":"rare","t":"Because they were so expensive, true destriers were actually rare. Many knights fought on cheaper horses.","pill":"ACTUALLY RARE","spot":"blue","chars":[{"who":"knight","pose":"stand","x":540}]},
+{"scene":"rare","t":"A great horse was a status symbol. Like a supercar today.","big":"A SUPERCAR","big_col":"y","spot":"map"},
+{"scene":"cta","t":"What would you spend a fortune on: horse, armor or castle? Tell me in the comments.","title":"WHAT WOULD YOU BUY?","title_size":84,"cta":["HORSE","ARMOR","CASTLE"],"chars":[{"who":"horse","x":540}]},
+{"scene":"cta","t":"Follow for a new medieval fact every day.","title":"WHAT WOULD YOU BUY?","title_size":84,"keep":true,"follow":"FOLLOW: 1 MEDIEVAL FACT A DAY","chars":[{"who":"horse","x":540}]},
+{"scene":"cta","t":"Tomorrow: the summer when hundreds of people could not stop dancing.","title":"TOMORROW","pill":"THE DANCING PLAGUE","chars":[{"who":"lady","pose":"stand","x":540}]}
+]

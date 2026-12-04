@@ -1,0 +1,18 @@
+[
+{"scene":"hook","t":"Why did knights paint lions, eagles and stripes on their shields? It wasn't just for style.","title":"COATS OF ARMS","props":[{"what":"shield","x":540,"s":1.5}]},
+{"scene":"hook","t":"It was a matter of life and death.","title":"COATS OF ARMS","keep":true,"big":"LIFE OR DEATH","big_col":"y","props":[{"what":"shield","x":540,"s":1.5}]},
+{"scene":"helmet","t":"In the eleven hundreds, helmets got bigger and covered more of the face.","pill":"FACES HIDDEN","spot":"red","chars":[{"who":"knight","pose":"stand","x":540}]},
+{"scene":"helmet","t":"In battle, every knight in armor looked almost the same. Friend or enemy? Hard to tell.","pill":"FRIEND OR ENEMY?","spot":"red","chars":[{"who":"knight","pose":"stand","x":330},{"who":"knight","pose":"stand","x":750,"plume":[60,90,220]}]},
+{"scene":"helmet","t":"So nobles began to paint big, simple symbols on their shields. Around the eleven forties.","stat":["FIRST COATS OF ARMS","~1140s"],"spot":"red","props":[{"what":"shield","x":540}]},
+{"scene":"rules","t":"The designs had to be readable from far away. So they followed one simple rule.","pill":"READ FROM FAR AWAY","spot":"blue"},
+{"scene":"rules","t":"Don't put a color on a color. Put gold or silver on a color, or the other way round.","checks":["GOLD ON RED","SILVER ON BLUE"],"spot":"blue","props":[{"what":"shield","x":540}]},
+{"scene":"rules","t":"And the favorite animal? The lion. Strong, brave, and easy to recognize.","pill":"#1 ANIMAL: LION","spot":"blue"},
+{"scene":"herald","t":"Soon there were so many coats of arms that experts had to keep track of them: the heralds.","pill":"THE HERALDS","spot":"yellow","chars":[{"who":"monk","pose":"stand","x":540}]},
+{"scene":"herald","t":"At tournaments, heralds announced every knight just by looking at his shield. That's where the word heraldry comes from.","pill":"HERALDRY","spot":"yellow","chars":[{"who":"monk","pose":"stand","x":360},{"who":"knight","pose":"stand","x":720}]},
+{"scene":"family","t":"Coats of arms were passed from father to son. They became the logo of a whole family.","pill":"FAMILY LOGO","spot":"green","chars":[{"who":"king","pose":"stand","x":360},{"who":"knight","pose":"stand","x":720}]},
+{"scene":"family","t":"Most nobles couldn't write, so they pressed their arms into wax seals to sign letters.","pill":"WAX SEAL = SIGNATURE","spot":"green","props":[{"what":"book","x":540}]},
+{"scene":"today","t":"Look around today. Football badges, city flags, car logos. Many still use the same ideas.","checks":["FOOTBALL","CITIES","CARS"],"spot":"map"},
+{"scene":"cta","t":"What would be on your coat of arms? Tell me in the comments.","title":"YOUR COAT OF ARMS?","title_size":84,"props":[{"what":"shield","x":540,"s":1.3}]},
+{"scene":"cta","t":"Follow for a new medieval fact every day.","title":"YOUR COAT OF ARMS?","title_size":84,"keep":true,"follow":"FOLLOW: 1 MEDIEVAL FACT A DAY","props":[{"what":"shield","x":540,"s":1.3}]},
+{"scene":"cta","t":"Tomorrow: how long did it take to copy one book by hand?","title":"TOMORROW","pill":"BOOKS BY HAND","props":[{"what":"book","x":540}]}
+]

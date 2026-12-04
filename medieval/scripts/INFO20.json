@@ -1,0 +1,18 @@
+[
+{"scene":"hook","t":"In the summer of fifteen eighteen, people in one city started dancing. And they could not stop.","title":"THE DANCING PLAGUE","title_size":84,"chars":[{"who":"lady","pose":"stand","x":540}]},
+{"scene":"hook","t":"For days. For weeks. This really happened.","title":"THE DANCING PLAGUE","title_size":84,"keep":true,"big":"IT'S REAL","big_col":"y","chars":[{"who":"lady","pose":"stand","x":540}]},
+{"scene":"start","t":"The city was Strasbourg, at the very end of the Middle Ages. On July fourteenth, a woman called Frau Troffea stepped into the street and began to dance.","pill":"STRASBOURG, 1518","spot":"red","chars":[{"who":"lady","pose":"stand","x":540}]},
+{"scene":"start","t":"No music, no festival. She danced for days, until she collapsed. Then she got up and kept going.","pill":"NO MUSIC","spot":"red","chars":[{"who":"lady","pose":"stand","x":540}]},
+{"scene":"spread","t":"Within a week, more than thirty people had joined her.","stat":["AFTER ONE WEEK","30+ DANCERS"],"spot":"blue"},
+{"scene":"spread","t":"By August, some reports say up to four hundred.","count":[30,400,""],"pill":"DANCERS","spot":"blue","chars":[{"who":"peasant","pose":"stand","x":330},{"who":"lady","pose":"stand","x":750}]},
+{"scene":"fix","t":"And the city's solution? Even more dancing.","big":"MORE DANCING?!","big_col":"y","spot":"yellow"},
+{"scene":"fix","t":"Doctors said the dancers had overheated blood. They had to dance it out.","pill":"\"HOT BLOOD\"","spot":"yellow","chars":[{"who":"monk","pose":"stand","x":540}]},
+{"scene":"fix","t":"So the council built a stage, cleared halls and hired musicians to keep them moving. It only made things worse.","checks":["A STAGE","HALLS","MUSICIANS"],"spot":"yellow"},
+{"scene":"end","t":"Some accounts say dancers collapsed from exhaustion, and some died. Historians still debate how many.","pill":"EXHAUSTION","spot":"green"},
+{"scene":"end","t":"Finally, the dancers were taken to a shrine of Saint Vitus to pray. And slowly, it stopped.","pill":"SHRINE OF ST. VITUS","spot":"green","chars":[{"who":"monk","pose":"stand","x":540}]},
+{"scene":"why","t":"Why did it happen? Nobody knows for sure. The city had suffered famine and disease for years.","checks":["FAMINE","DISEASE","FEAR"],"spot":"map"},
+{"scene":"why","t":"Many historians think it was mass panic, caused by extreme stress and fear of a curse.","pill":"MASS PANIC?","spot":"map"},
+{"scene":"cta","t":"What do you think caused it? Tell me in the comments.","title":"WHAT CAUSED IT?","title_size":92,"cta":["STRESS","CURSE","OTHER"],"chars":[{"who":"lady","pose":"stand","x":540}]},
+{"scene":"cta","t":"Follow for a new medieval fact every day.","title":"WHAT CAUSED IT?","title_size":92,"keep":true,"follow":"FOLLOW: 1 MEDIEVAL FACT A DAY","chars":[{"who":"lady","pose":"stand","x":540}]},
+{"scene":"cta","t":"Tomorrow: the trebuchet, the medieval super weapon.","title":"TOMORROW","pill":"THE TREBUCHET","props":[{"what":"trebuchet","x":540}]}
+]

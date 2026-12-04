@@ -1,0 +1,17 @@
+[
+{"scene":"hook","t":"The most feared weapon of the Middle Ages had no gunpowder. Just wood, rope and gravity.","title":"THE TREBUCHET","props":[{"what":"trebuchet","x":540,"s":1.4}]},
+{"scene":"hook","t":"It could smash castle walls from hundreds of meters away.","title":"THE TREBUCHET","keep":true,"big":"WALL BREAKER","big_col":"y","props":[{"what":"trebuchet","x":540,"s":1.4}]},
+{"scene":"how","t":"Here's the trick. A giant arm, with a heavy box of weights on the short end.","pill":"HEAVY COUNTERWEIGHT","spot":"yellow","props":[{"what":"trebuchet","x":540}]},
+{"scene":"how","t":"Release it, the weight drops, and the long end whips up a sling with a huge stone.","checks":["DROP","SWING","FLY"],"spot":"yellow","props":[{"what":"trebuchet","x":540}]},
+{"scene":"how","t":"Counterweight trebuchets appeared in Europe in the eleven hundreds and quickly became the king of sieges.","pill":"KING OF SIEGES","spot":"yellow","props":[{"what":"castle","x":540}]},
+{"scene":"wolf","t":"The most famous one had a name: the Warwolf.","pill":"THE WARWOLF","spot":"red","props":[{"what":"trebuchet","x":540,"s":1.4}]},
+{"scene":"wolf","t":"In thirteen oh four, King Edward the First of England built it to attack Stirling Castle in Scotland.","pill":"STIRLING, 1304","spot":"red","chars":[{"who":"king","pose":"stand","x":360}],"props":[{"what":"castle","x":720}]},
+{"scene":"wolf","t":"Dozens of workers needed months to build it. It may have been the biggest trebuchet ever made.","stat":["BUILD TIME","MONTHS"],"spot":"red"},
+{"scene":"wolf","t":"Machines like this hurled stones of up to around one hundred forty kilograms.","stat":["STONE WEIGHT","~140 KG"],"spot":"red"},
+{"scene":"twist","t":"And the crazy part? The Scots saw it and offered to surrender before it fired a single shot.","big":"WE SURRENDER!","big_col":"y","spot":"blue","chars":[{"who":"knight","pose":"stand","x":540,"plume":[60,90,220]}]},
+{"scene":"twist","t":"Edward refused. He wanted to test his new weapon first. So the Warwolf fired, and smashed part of the wall.","pill":"TEST FIRST","spot":"blue","chars":[{"who":"king","pose":"stand","x":540}]},
+{"scene":"twist","t":"Only then did he accept the surrender.","pill":"THEN: SURRENDER","spot":"blue"},
+{"scene":"cta","t":"Would you rather defend the castle or fire the Warwolf? Tell me in the comments.","title":"DEFEND OR ATTACK?","title_size":86,"cta":["DEFEND","ATTACK"],"props":[{"what":"trebuchet","x":540}]},
+{"scene":"cta","t":"Follow for a new medieval fact every day.","title":"DEFEND OR ATTACK?","title_size":86,"keep":true,"follow":"FOLLOW: 1 MEDIEVAL FACT A DAY","props":[{"what":"trebuchet","x":540}]},
+{"scene":"cta","t":"Tomorrow: the English law that forced men to practice archery.","title":"TOMORROW","pill":"ARCHERY BY LAW","chars":[{"who":"archer","x":540}]}
+]

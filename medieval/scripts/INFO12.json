@@ -1,0 +1,17 @@
+[
+{"scene":"hook","t":"What did a medieval peasant actually eat every day? Not what you see in the movies.","title":"PEASANT FOOD","chars":[{"who":"peasant","pose":"stand","x":540}]},
+{"scene":"hook","t":"No giant turkey legs. Here's a real day of food.","title":"PEASANT FOOD","keep":true,"big":"NO TURKEY LEGS","big_col":"y","chars":[{"who":"peasant","pose":"stand","x":540}]},
+{"scene":"bread","t":"Number one: bread. Lots of it. But not soft white bread.","pill":"1. BREAD","spot":"yellow","props":[{"what":"bread","x":540,"s":1.4}]},
+{"scene":"bread","t":"Peasants mostly ate dark, heavy loaves made from rye or barley. White wheat bread was for the rich.","checks":["RYE","BARLEY"],"spot":"yellow","props":[{"what":"bread","x":540,"s":1.4}]},
+{"scene":"bread","t":"And often they had to pay the lord to use his oven.","pill":"PAY TO BAKE","spot":"yellow","chars":[{"who":"king","pose":"stand","x":360}],"props":[{"what":"coins","x":720}]},
+{"scene":"pot","t":"Number two: pottage. A thick stew that cooked in one pot over the fire, all day long.","pill":"2. POTTAGE","spot":"green","props":[{"what":"pot","x":540,"s":1.4}]},
+{"scene":"pot","t":"Peas, beans, oats, onions, leeks, cabbage. Whatever grew in the garden went in.","checks":["PEAS","BEANS","LEEKS","CABBAGE"],"spot":"green","props":[{"what":"pot","x":540}]},
+{"scene":"ale","t":"Number three: ale. Adults and even children drank it every day.","pill":"3. ALE","spot":"blue","props":[{"what":"barrel","x":540,"s":1.4}]},
+{"scene":"ale","t":"But most of it was weak small beer. It was basically food you could drink.","pill":"SMALL BEER","spot":"blue","props":[{"what":"barrel","x":540}]},
+{"scene":"meat","t":"And meat? Mostly pork, like bacon, and mostly on special days. Pigs were the easiest animals to keep.","pill":"MEAT = SPECIAL","spot":"red","chars":[{"who":"pig","x":540}]},
+{"scene":"meat","t":"Add some cheese, eggs and fruit when the season was good.","checks":["CHEESE","EGGS","FRUIT"],"spot":"red"},
+{"scene":"twist","t":"The twist: the rich ate tons of meat and few vegetables. In some ways, peasants ate healthier. As long as the harvest didn't fail.","big":"HEALTHIER?","big_col":"y","spot":"map","chars":[{"who":"king","pose":"stand","x":330},{"who":"peasant","pose":"stand","x":750}]},
+{"scene":"cta","t":"Could you live on bread, stew and ale? Tell me in the comments.","title":"COULD YOU?","title_size":100,"cta":["YES","NO WAY"],"props":[{"what":"pot","x":540}]},
+{"scene":"cta","t":"Follow for a new medieval fact every day.","title":"COULD YOU?","title_size":100,"keep":true,"follow":"FOLLOW: 1 MEDIEVAL FACT A DAY","props":[{"what":"pot","x":540}]},
+{"scene":"cta","t":"Tomorrow: did medieval people really never take a bath?","title":"TOMORROW","pill":"NEVER BATHED?","props":[{"what":"bath","x":540}]}
+]

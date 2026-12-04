@@ -1,0 +1,17 @@
+[
+{"scene":"hook","t":"Why were castle windows so tiny? Some were barely wider than your hand.","title":"TINY WINDOWS?","props":[{"what":"window","x":540,"s":1.5}]},
+{"scene":"hook","t":"It wasn't bad design. It was a deadly trick.","title":"TINY WINDOWS?","keep":true,"big":"A TRICK!","big_col":"y","props":[{"what":"window","x":540,"s":1.5}]},
+{"scene":"slit","t":"Many of these openings were arrow slits. On the outside, often only about ten centimeters wide.","stat":["ARROW SLIT OUTSIDE","~10 CM"],"spot":"red","props":[{"what":"castle","x":540}]},
+{"scene":"slit","t":"Almost impossible to hit from below. Attackers had to aim at a tiny gap in a stone wall.","pill":"HARD TO HIT","spot":"red","chars":[{"who":"knight","pose":"stand","x":360}],"props":[{"what":"castle","x":720}]},
+{"scene":"slit","t":"But on the inside, the wall opened up wide, like a funnel.","pill":"WIDE INSIDE","spot":"blue","chars":[{"who":"archer","x":540}]},
+{"scene":"slit","t":"So the archer could step left and right, aim in many directions, and hide to the side while reloading.","checks":["MOVE","AIM","HIDE"],"spot":"blue","chars":[{"who":"archer","x":540}]},
+{"scene":"slit","t":"Later, builders added a cross slot, so archers could aim sideways too.","pill":"CROSS-SHAPED","spot":"blue","props":[{"what":"bow","x":540}]},
+{"scene":"glass","t":"There was another reason for small windows: glass was expensive.","pill":"GLASS = EXPENSIVE","spot":"yellow","props":[{"what":"coins","x":540}]},
+{"scene":"glass","t":"Many windows had no glass at all. Just wooden shutters, or cloth soaked in oil to let some light through.","checks":["SHUTTERS","OILED CLOTH"],"spot":"yellow","props":[{"what":"window","x":540}]},
+{"scene":"glass","t":"Small holes meant less cold wind in winter. Castles were cold enough already.","pill":"LESS COLD","spot":"yellow","chars":[{"who":"peasant","pose":"stand","x":540}]},
+{"scene":"late","t":"In the safer rooms high up, lords did build bigger windows. Some even had window seats.","pill":"BIG WINDOWS UP HIGH","spot":"green","chars":[{"who":"lady","pose":"stand","x":540}]},
+{"scene":"late","t":"And when guns arrived, the slits got round holes at the bottom. For a new kind of weapon.","pill":"GUN PORTS","spot":"map"},
+{"scene":"cta","t":"Could you hit an arrow slit from a hundred meters? Tell me in the comments.","title":"COULD YOU HIT IT?","title_size":90,"cta":["EASY","NO CHANCE"],"chars":[{"who":"archer","x":540}]},
+{"scene":"cta","t":"Follow for a new medieval fact every day.","title":"COULD YOU HIT IT?","title_size":90,"keep":true,"follow":"FOLLOW: 1 MEDIEVAL FACT A DAY","chars":[{"who":"archer","x":540}]},
+{"scene":"cta","t":"Tomorrow: medieval people already had fast food.","title":"TOMORROW","pill":"MEDIEVAL FAST FOOD","props":[{"what":"bread","x":540}]}
+]

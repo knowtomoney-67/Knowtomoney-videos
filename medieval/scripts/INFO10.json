@@ -1,0 +1,18 @@
+[
+{"scene":"hook","t":"In just four years, one disease killed about a third of everyone in Europe.","title":"THE BLACK DEATH","chars":[{"who":"rat","x":540}]},
+{"scene":"hook","t":"Maybe even half. It was called the Black Death.","title":"THE BLACK DEATH","keep":true,"stat":["EUROPE'S POPULATION LOST","1/3 TO 1/2"],"chars":[{"who":"rat","x":540}]},
+{"scene":"ships","t":"In October thirteen forty seven, trading ships from the Black Sea docked in Messina, on Sicily.","pill":"MESSINA, 1347","spot":"blue","chars":[{"who":"peasant","pose":"stand","x":330},{"who":"knight","pose":"stand","x":750}]},
+{"scene":"ships","t":"Many sailors on board were already sick. The city sent the ships away. Too late.","big":"TOO LATE","big_col":"y","spot":"blue"},
+{"scene":"spread","t":"From the ports, it spread along the trade routes. Italy, France, England, Germany.","checks":["ITALY","FRANCE","ENGLAND","GERMANY"],"spot":"map"},
+{"scene":"spread","t":"The usual explanation: fleas, carried by rats, living on ships and in towns.","pill":"FLEAS + RATS","spot":"map","chars":[{"who":"rat","x":420},{"who":"rat","x":680}]},
+{"scene":"spread","t":"Nobody back then knew that. Doctors blamed bad air or the stars.","checks":["BAD AIR","THE STARS"],"chars":[{"who":"monk","pose":"stand","x":540}],"spot":"red"},
+{"scene":"myth","t":"And that famous plague doctor with the bird mask? He didn't exist yet.","pill":"THE BIRD MASK?","spot":"green","chars":[{"who":"monk","pose":"stand","x":540}]},
+{"scene":"myth","t":"That costume comes from the sixteen hundreds, about three hundred years later.","stat":["BIRD MASK INVENTED","1600s"],"spot":"green"},
+{"scene":"after","t":"Here's the twist. After the plague, there were far fewer workers.","pill":"FEWER WORKERS","spot":"yellow","chars":[{"who":"peasant","pose":"stand","x":540}]},
+{"scene":"after","t":"So the survivors could ask for higher wages, and many did.","big":"WAGES UP","big_col":"y","props":[{"what":"coins","x":540}],"spot":"yellow"},
+{"scene":"after","t":"In England, the king even passed a law in thirteen fifty one to keep wages low. It barely worked.","pill":"WAGE LAW, 1351","chars":[{"who":"king","pose":"stand","x":540}],"spot":"yellow"},
+{"scene":"after","t":"Europe's population needed more than a century to recover.","stat":["TIME TO RECOVER","100+ YEARS"],"spot":"map"},
+{"scene":"cta","t":"Would you have stayed in the city, or fled to the countryside? Tell me in the comments.","title":"STAY OR FLEE?","title_size":96,"cta":["STAY","FLEE"],"chars":[{"who":"peasant","pose":"stand","x":540}]},
+{"scene":"cta","t":"Follow for a new medieval fact every day.","title":"STAY OR FLEE?","title_size":96,"keep":true,"follow":"FOLLOW: 1 MEDIEVAL FACT A DAY","chars":[{"who":"peasant","pose":"stand","x":540}]},
+{"scene":"cta","t":"Tomorrow: did Vikings really wear horns?","title":"TOMORROW","pill":"VIKING HORNS?","chars":[{"who":"viking","x":540,"horns":true}]}
+]

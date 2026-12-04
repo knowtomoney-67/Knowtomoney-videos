@@ -1,0 +1,17 @@
+[
+{"scene":"hook","t":"Vikings with horns on their helmets. Everyone knows that picture.","title":"VIKING HORNS?","chars":[{"who":"viking","x":540,"horns":true}]},
+{"scene":"hook","t":"There's just one problem. It's almost completely made up.","title":"VIKING HORNS?","keep":true,"big":"MADE UP!","big_col":"y","chars":[{"who":"viking","x":540,"horns":true}]},
+{"scene":"opera","t":"The horns come from an opera. In eighteen seventy six, Wagner's Ring of the Nibelung premiered in Germany.","pill":"OPERA, 1876","spot":"red","chars":[{"who":"king","pose":"stand","x":330},{"who":"lady","pose":"stand","x":750}]},
+{"scene":"opera","t":"The costume designer, Carl Emil Doepler, gave the Norse characters horned helmets.","pill":"COSTUME DESIGNER","spot":"red","chars":[{"who":"viking","x":540,"horns":true}]},
+{"scene":"opera","t":"It looked dramatic. Painters, films and cartoons copied it. And the myth was born.","checks":["PAINTINGS","FILMS","CARTOONS"],"spot":"red"},
+{"scene":"real","t":"So what did real Vikings wear? Only one complete Viking helmet has ever been found.","pill":"ONLY ONE FOUND","spot":"blue","chars":[{"who":"viking","x":540,"horns":false}]},
+{"scene":"real","t":"It was dug up in nineteen forty three at Gjermundbu in Norway. A simple, rounded iron cap with a face guard.","stat":["GJERMUNDBU HELMET","FOUND 1943"],"spot":"blue"},
+{"scene":"real","t":"No horns at all. And no written source from the time mentions horned helmets.","big":"NO HORNS","big_col":"y","spot":"blue","chars":[{"who":"viking","x":540,"horns":false}]},
+{"scene":"real","t":"Iron was expensive, so many Vikings probably fought with no metal helmet at all.","pill":"IRON = EXPENSIVE","props":[{"what":"shield","x":540}],"spot":"green"},
+{"scene":"why","t":"And think about it. Horns would be easy to grab in a fight. Not very smart.","pill":"EASY TO GRAB","spot":"green","chars":[{"who":"viking","x":330,"horns":true},{"who":"knight","pose":"stand","x":750}]},
+{"scene":"bronze","t":"Horned helmets did exist in Scandinavia. But in the Bronze Age, around two thousand years before the Vikings.","stat":["REAL HORNED HELMETS","BRONZE AGE"],"spot":"yellow"},
+{"scene":"bronze","t":"They were probably for ceremonies, not for battle.","pill":"FOR CEREMONIES","spot":"yellow","chars":[{"who":"monk","pose":"stand","x":540}]},
+{"scene":"cta","t":"Horns or no horns: which looks cooler? Tell me in the comments.","title":"WHICH IS COOLER?","title_size":90,"cta":["HORNS","NO HORNS"],"chars":[{"who":"viking","x":540,"horns":true}]},
+{"scene":"cta","t":"Follow for a new medieval fact every day.","title":"WHICH IS COOLER?","title_size":90,"keep":true,"follow":"FOLLOW: 1 MEDIEVAL FACT A DAY","chars":[{"who":"viking","x":540,"horns":true}]},
+{"scene":"cta","t":"Tomorrow: what did a medieval peasant actually eat?","title":"TOMORROW","pill":"PEASANT FOOD","chars":[{"who":"peasant","pose":"stand","x":540}]}
+]

@@ -1,0 +1,215 @@
+[
+ {
+  "scene": "hook",
+  "t": "Kings and queens paid a fortune for unicorn horns.",
+  "title": "UNICORN HORNS",
+  "props": [
+   {
+    "what": "horn",
+    "x": 540,
+    "s": 1.5
+   }
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "Real ones. You could hold them in your hand. So what were they really?",
+  "title": "UNICORN HORNS",
+  "keep": true,
+  "big": "REAL?",
+  "big_col": "y",
+  "props": [
+   {
+    "what": "horn",
+    "x": 540,
+    "s": 1.5
+   }
+  ]
+ },
+ {
+  "scene": "belief",
+  "t": "Medieval people believed unicorns were real animals. And their horn had magic powers.",
+  "pill": "MAGIC POWERS",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "horse",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "belief",
+  "t": "They said only a pure maiden could tame one. Hunters used her as bait.",
+  "pill": "ONLY A MAIDEN",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "lady",
+    "pose": "stand",
+    "x": 380
+   },
+   {
+    "who": "horse",
+    "x": 720
+   }
+  ]
+ },
+ {
+  "scene": "belief",
+  "t": "It could heal wounds, purify water, and above all: detect poison.",
+  "checks": [
+   "HEAL",
+   "PURIFY",
+   "DETECT POISON"
+  ],
+  "spot": "green"
+ },
+ {
+  "scene": "belief",
+  "t": "Rich people dipped pieces of horn into their food and drinks, hoping it would warn them.",
+  "pill": "POISON TEST",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "king",
+    "pose": "stand",
+    "x": 360
+   }
+  ],
+  "props": [
+   {
+    "what": "horn",
+    "x": 720
+   }
+  ]
+ },
+ {
+  "scene": "price",
+  "t": "Powdered horn could cost more than ten times its weight in gold.",
+  "stat": [
+   "UNICORN POWDER",
+   "10X GOLD"
+  ],
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "coins",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "price",
+  "t": "Queen Elizabeth the First reportedly owned a horn valued at ten thousand pounds. About the price of a castle.",
+  "pill": "= A CASTLE",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "castle",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "truth",
+  "t": "The truth? Most came from the sea. From a whale called the narwhal.",
+  "big": "A WHALE!",
+  "big_col": "y",
+  "spot": "blue"
+ },
+ {
+  "scene": "truth",
+  "t": "Its long spiral horn is actually a tooth. It can grow almost three meters long.",
+  "stat": [
+   "NARWHAL TOOTH",
+   "UP TO ~3 M"
+  ],
+  "spot": "blue"
+ },
+ {
+  "scene": "truth",
+  "t": "Vikings and northern traders brought the tusks south and kept quiet about where they came from.",
+  "pill": "KEEP IT SECRET",
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "viking",
+    "x": 540
+   }
+  ],
+  "props": [
+   {
+    "what": "horn",
+    "x": 760
+   }
+  ]
+ },
+ {
+  "scene": "truth",
+  "t": "Only in the sixteen hundreds did scientists show that these horns came from narwhals. And the prices crashed.",
+  "pill": "PRICES CRASH",
+  "spot": "red",
+  "props": [
+   {
+    "what": "coins",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "truth",
+  "t": "Danish kings were even crowned on a throne decorated with these unicorn horns. You can still see it in Copenhagen.",
+  "pill": "THE UNICORN THRONE",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "king",
+    "pose": "stand",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Would you have believed it was a unicorn? Tell me in the comments.",
+  "title": "WOULD YOU BELIEVE?",
+  "title_size": 86,
+  "cta": [
+   "UNICORN",
+   "WHALE"
+  ],
+  "props": [
+   {
+    "what": "horn",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Follow for a new medieval fact every day.",
+  "title": "WOULD YOU BELIEVE?",
+  "title_size": 86,
+  "keep": true,
+  "follow": "FOLLOW: 1 MEDIEVAL FACT A DAY",
+  "props": [
+   {
+    "what": "horn",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Tomorrow: why were castle windows so narrow?",
+  "title": "TOMORROW",
+  "pill": "NARROW WINDOWS",
+  "props": [
+   {
+    "what": "window",
+    "x": 540
+   }
+  ]
+ }
+]

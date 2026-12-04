@@ -1,0 +1,197 @@
+[
+ {
+  "scene": "hook",
+  "t": "People in the Middle Ages never took a bath. That's what everyone says.",
+  "title": "NEVER BATHED?",
+  "props": [
+   {
+    "what": "bath",
+    "x": 540,
+    "s": 1.4
+   }
+  ]
+ },
+ {
+  "scene": "hook",
+  "t": "But it's mostly a myth. Many medieval people loved a hot bath.",
+  "title": "NEVER BATHED?",
+  "keep": true,
+  "big": "MYTH!",
+  "big_col": "y",
+  "props": [
+   {
+    "what": "bath",
+    "x": 540,
+    "s": 1.4
+   }
+  ]
+ },
+ {
+  "scene": "paris",
+  "t": "In the year twelve ninety two, the tax records of Paris list twenty six public bathhouses.",
+  "stat": [
+   "PARIS BATHHOUSES, 1292",
+   "26"
+  ],
+  "spot": "blue"
+ },
+ {
+  "scene": "paris",
+  "t": "In the mornings, criers walked the streets shouting that the baths were hot.",
+  "pill": "\"THE BATHS ARE HOT!\"",
+  "spot": "blue",
+  "chars": [
+   {
+    "who": "peasant",
+    "pose": "stand",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "towns",
+  "t": "Even small towns had bathhouses. Some were built next to the bakery, to use the heat from the ovens.",
+  "pill": "BATH + BAKERY",
+  "spot": "yellow",
+  "props": [
+   {
+    "what": "bread",
+    "x": 360
+   },
+   {
+    "what": "bath",
+    "x": 720
+   }
+  ]
+ },
+ {
+  "scene": "towns",
+  "t": "People went there to wash, sweat in steam rooms, chat, and even eat and drink.",
+  "checks": [
+   "WASH",
+   "STEAM",
+   "CHAT",
+   "EAT"
+  ],
+  "spot": "yellow"
+ },
+ {
+  "scene": "home",
+  "t": "At home, people washed their hands and face every day, using a basin of water.",
+  "pill": "WASH DAILY",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "lady",
+    "pose": "stand",
+    "x": 540
+   }
+  ],
+  "props": [
+   {
+    "what": "bucket",
+    "x": 760
+   }
+  ]
+ },
+ {
+  "scene": "home",
+  "t": "And kings traveled with their own bathtubs. Some even had hot water piped in.",
+  "pill": "ROYAL BATHTUBS",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "king",
+    "pose": "stand",
+    "x": 360
+   }
+  ],
+  "props": [
+   {
+    "what": "bath",
+    "x": 720
+   }
+  ]
+ },
+ {
+  "scene": "home",
+  "t": "They used soap too. Made from animal fat or olive oil, with ash or lye.",
+  "pill": "SOAP EXISTED",
+  "spot": "green",
+  "chars": [
+   {
+    "who": "lady",
+    "pose": "stand",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "why",
+  "t": "So where does the myth come from? Around the fifteen hundreds, bathhouses started to close.",
+  "pill": "1500s: BATHS CLOSE",
+  "spot": "red"
+ },
+ {
+  "scene": "why",
+  "t": "Diseases were spreading, and doctors believed hot water opened your skin to bad air.",
+  "pill": "FEAR OF DISEASE",
+  "spot": "red",
+  "chars": [
+   {
+    "who": "monk",
+    "pose": "stand",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "why",
+  "t": "So the real era of not bathing came after the Middle Ages, not during them.",
+  "big": "LATER!",
+  "big_col": "y",
+  "spot": "map"
+ },
+ {
+  "scene": "cta",
+  "t": "Would you go to a medieval bathhouse? Tell me in the comments.",
+  "title": "WOULD YOU GO?",
+  "title_size": 96,
+  "cta": [
+   "YES",
+   "NO"
+  ],
+  "props": [
+   {
+    "what": "bath",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Follow for a new medieval fact every day.",
+  "title": "WOULD YOU GO?",
+  "title_size": 96,
+  "keep": true,
+  "follow": "FOLLOW: 1 MEDIEVAL FACT A DAY",
+  "props": [
+   {
+    "what": "bath",
+    "x": 540
+   }
+  ]
+ },
+ {
+  "scene": "cta",
+  "t": "Tomorrow: people paid a fortune for unicorn horns. What were they really?",
+  "title": "TOMORROW",
+  "pill": "UNICORN HORNS",
+  "props": [
+   {
+    "what": "horn",
+    "x": 540
+   }
+  ]
+ }
+]

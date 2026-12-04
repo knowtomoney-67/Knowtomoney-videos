@@ -14,7 +14,7 @@ for s, tl in zip(S, TM["lines"]):
 VEND = TM["voice_end"]
 END_CARD = 3.2
 DUR = VEND + 0.5 + END_CARD
-CH = chunks_from_timing({"lines": [{"text": l["t"], "start": l["start"], "end": l["end"]} for l in LINES]}, maxw=3)
+CH = chunks_from_timing({"lines": [{"text": l.get("sub", l["t"]), "start": l["start"], "end": l["end"]} for l in LINES]}, maxw=3)
 COL = {"y": TW.Y, "r": TW.R, "g": TW.G, None: (255, 255, 255)}
 ORANGE = (249, 115, 22)
 _maps = {}

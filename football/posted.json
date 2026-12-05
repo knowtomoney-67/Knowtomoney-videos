@@ -1,0 +1,16 @@
+[
+ {"name":"FF_INFO01","title":"This goal would NOT count!","when":"2026-12-05 16:2x (sofort)","status":"öffentlich","url":"https://youtube.com/shorts/xR_l3xmu0UM"},
+ {"name":"FF_MIT01","title":"Where would YOU shoot? Penalty challenge","when":"2026-12-05 20:00","status":"geplant","url":"https://youtube.com/shorts/Q44WJMOp14Y"},
+ {"name":"FF_INFO02","when":"2026-12-06 08:00","status":"geplant"},
+ {"name":"FF_MIT02","when":"2026-12-06 16:00","status":"geplant"},
+ {"name":"FF_INFO03","when":"2026-12-07 08:00","status":"geplant"},
+ {"name":"FF_MIT03","when":"2026-12-07 16:00","status":"geplant"},
+ {"name":"FF_INFO04","when":"2026-12-08 08:00","status":"geplant"},
+ {"name":"FF_MIT04","when":"2026-12-08 16:00","status":"geplant"},
+ {"name":"FF_INFO05","when":"2026-12-09 08:00","status":"geplant"},
+ {"name":"FF_MIT05","when":"2026-12-09 16:00","status":"geplant"},
+ {"name":"FF_INFO06","when":"2026-12-10 08:00","status":"fertig, noch nicht hochgeladen (Upload-Limit)","file":"videos/football-info06.mp4"},
+ {"name":"FF_MIT06","when":"2026-12-10 16:00","status":"fertig, noch nicht hochgeladen (Upload-Limit)","file":"videos/football-mit06.mp4"},
+ {"name":"FF_INFO07","when":"2026-12-11 08:00","status":"fertig, noch nicht hochgeladen (Upload-Limit)","file":"videos/football-info07.mp4"},
+ {"name":"FF_MIT07","when":"2026-12-11 16:00","status":"fertig, noch nicht hochgeladen (Upload-Limit)","file":"videos/football-mit07.mp4"}
+]

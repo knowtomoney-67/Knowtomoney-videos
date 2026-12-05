@@ -1,0 +1,130 @@
+[
+{
+"scene": "hook",
+"t": "Two of these rules are real. One is fake. Find it!",
+"title": "SPOT THE FAKE",
+"chars": [
+{
+"who": "ref",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "center"
+},
+{
+"scene": "list",
+"t": "A: You can't score directly from a throw-in.",
+"options": [
+"NO GOAL FROM THROW-IN"
+],
+"spot": "wing"
+},
+{
+"scene": "list",
+"t": "B: A goalkeeper may only hold the ball for six seconds.",
+"options": [
+"NO GOAL FROM THROW-IN",
+"KEEPER: 6 SECONDS"
+]
+},
+{
+"scene": "list",
+"t": "C: A player must leave the pitch after scoring a hat-trick.",
+"options": [
+"NO GOAL FROM THROW-IN",
+"KEEPER: 6 SECONDS",
+"HAT-TRICK = OFF"
+],
+"pause": 1.0
+},
+{
+"scene": "count",
+"t": "Which one is fake? Three.",
+"big": "3",
+"big_y": 700,
+"big_size": 240,
+"pause": 0.5
+},
+{
+"scene": "count",
+"t": "Two.",
+"big": "2",
+"big_y": 700,
+"big_size": 240,
+"pause": 0.5
+},
+{
+"scene": "count",
+"t": "One.",
+"big": "1",
+"big_y": 700,
+"big_size": 240,
+"pause": 0.4
+},
+{
+"scene": "answer",
+"t": "C is fake! Score three goals and you stay on the pitch.",
+"stamp": [
+"C = FAKE",
+"r"
+],
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+],
+"spot": "goal_r"
+},
+{
+"scene": "answer",
+"t": "By the way: the six second rule for keepers is real.",
+"pill": "B IS REAL",
+"chars": [
+{
+"who": "keeper",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "goal_l"
+},
+{
+"scene": "cta",
+"t": "Did you get it right? Comment yes or no.",
+"title": "GOT IT RIGHT?",
+"cta": [
+"YES",
+"NO"
+],
+"chars": [
+{
+"who": "ref",
+"pose": "point",
+"x": 540
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow for a new game every day.",
+"title": "GOT IT RIGHT?",
+"keep": true,
+"cta": [
+"YES",
+"NO"
+],
+"follow": "FOLLOW @FOOTBALLFACTS-67 · NEW GAME DAILY",
+"chars": [
+{
+"who": "ref",
+"pose": "up",
+"x": 540
+}
+]
+}
+]

@@ -1,0 +1,151 @@
+[
+{
+"scene": "hook",
+"t": "He scored before you could even sit down.",
+"title": "FASTEST GOAL",
+"props": [
+{
+"what": "stopwatch",
+"x": 540,
+"y": 1250
+}
+],
+"spot": "center"
+},
+{
+"scene": "who",
+"t": "The fastest goal in World Cup history: eleven seconds.",
+"count": [
+0,
+11,
+" SEC"
+],
+"props": [
+{
+"what": "stopwatch",
+"x": 540,
+"y": 1300,
+"s": 0.8
+}
+]
+},
+{
+"scene": "who",
+"t": "Scored by Hakan Şükür for Turkey, in two thousand two.",
+"title": "HAKAN ŞÜKÜR",
+"title2": "TURKEY · 2002",
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+],
+"spot": "goal_r"
+},
+{
+"scene": "how",
+"t": "South Korea kicked off and made a mistake.",
+"pill": "KICK-OFF MISTAKE",
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "run",
+"x": 540,
+"move": [
+300,
+700
+]
+}
+],
+"spot": "center"
+},
+{
+"scene": "how",
+"t": "Turkey won the ball, and Şükür shot.",
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "kick",
+"x": 380
+}
+],
+"props": [
+{
+"what": "goal",
+"x": 760,
+"y": 1250,
+"s": 0.8
+}
+],
+"shot": [
+[
+420,
+1200
+],
+[
+760,
+1120
+]
+],
+"arc": 120,
+"spot": "goal_r"
+},
+{
+"scene": "how",
+"t": "Goal!",
+"big": "GOAL!",
+"big_col": "g",
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+],
+"tint": "g"
+},
+{
+"scene": "cta",
+"t": "Could you score in eleven seconds? Comment yes or no.",
+"title": "11 SECONDS?",
+"cta": [
+"YES",
+"NO"
+],
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow for a new football fact every day.",
+"title": "11 SECONDS?",
+"keep": true,
+"cta": [
+"YES",
+"NO"
+],
+"follow": true,
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+]
+}
+]

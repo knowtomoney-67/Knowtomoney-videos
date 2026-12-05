@@ -1,0 +1,225 @@
+[
+{
+"scene": "hook",
+"t": "You're taking the penalty. Pick a side, now!",
+"title": "YOUR PENALTY",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "goal_l",
+"props": [
+{
+"what": "ball",
+"x": 540,
+"y": 1320
+}
+]
+},
+{
+"scene": "pick",
+"t": "Left, middle, or right?",
+"options": [
+"LEFT",
+"MIDDLE",
+"RIGHT"
+],
+"chars": [
+{
+"who": "keeper",
+"pose": "stand",
+"x": 540,
+"y": 1330
+}
+],
+"props": [
+{
+"what": "goal",
+"x": 540,
+"y": 1340,
+"s": 1.0
+}
+]
+},
+{
+"scene": "pick",
+"t": "Remember your choice. Three.",
+"big": "3",
+"big_y": 700,
+"big_size": 240,
+"chars": [
+{
+"who": "keeper",
+"pose": "stand",
+"x": 540,
+"wiggle": true
+}
+],
+"props": [
+{
+"what": "goal",
+"x": 540,
+"y": 1250,
+"s": 1.0
+}
+],
+"pause": 0.55
+},
+{
+"scene": "pick",
+"t": "Two.",
+"big": "2",
+"big_y": 700,
+"big_size": 240,
+"chars": [
+{
+"who": "keeper",
+"pose": "stand",
+"x": 540,
+"wiggle": true
+}
+],
+"props": [
+{
+"what": "goal",
+"x": 540,
+"y": 1250,
+"s": 1.0
+}
+],
+"pause": 0.55
+},
+{
+"scene": "pick",
+"t": "One.",
+"big": "1",
+"big_y": 700,
+"big_size": 240,
+"chars": [
+{
+"who": "keeper",
+"pose": "stand",
+"x": 540,
+"wiggle": true
+}
+],
+"props": [
+{
+"what": "goal",
+"x": 540,
+"y": 1250,
+"s": 1.0
+}
+],
+"pause": 0.55
+},
+{
+"scene": "dive",
+"t": "The keeper dives to the left!",
+"chars": [
+{
+"who": "keeper",
+"pose": "up",
+"x": 540,
+"move": [
+540,
+260
+],
+"angle": 70
+}
+],
+"props": [
+{
+"what": "goal",
+"x": 540,
+"y": 1250,
+"s": 1.0
+}
+],
+"big": "LEFT!",
+"big_col": "r",
+"spot": "goal_l"
+},
+{
+"scene": "dive",
+"t": "Picked left? Saved. Sorry!",
+"stamp": [
+"SAVED",
+"r"
+],
+"chars": [
+{
+"who": "keeper",
+"pose": "up",
+"x": 260,
+"angle": 70
+}
+],
+"props": [
+{
+"what": "goal",
+"x": 540,
+"y": 1250,
+"s": 1.0
+}
+]
+},
+{
+"scene": "goal",
+"t": "Picked middle or right? Goal!",
+"big": "GOAL!",
+"big_col": "g",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+],
+"spot": "center",
+"tint": "g"
+},
+{
+"scene": "cta",
+"t": "Did you score? Comment goal or saved.",
+"title": "DID YOU SCORE?",
+"cta": [
+"GOAL",
+"SAVED"
+],
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow and play again tomorrow.",
+"title": "DID YOU SCORE?",
+"keep": true,
+"cta": [
+"GOAL",
+"SAVED"
+],
+"follow": "FOLLOW @FOOTBALLFACTS-67 \u00b7 NEW GAME DAILY",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+]
+}
+]

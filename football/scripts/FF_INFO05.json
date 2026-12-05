@@ -1,0 +1,143 @@
+[
+{
+"scene": "hook",
+"t": "Red and yellow cards were invented at a traffic light.",
+"title": "TRAFFIC LIGHT?",
+"props": [
+{
+"what": "traffic",
+"x": 540,
+"y": 1250
+}
+],
+"spot": "center"
+},
+{
+"scene": "ref",
+"t": "An English referee called Ken Aston had a problem.",
+"pill": "KEN ASTON",
+"chars": [
+{
+"who": "ref",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "wing"
+},
+{
+"scene": "ref",
+"t": "Players from different countries often didn't understand his warnings.",
+"pill": "LOST IN TRANSLATION",
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "stand",
+"x": 330,
+"wiggle": true
+},
+{
+"who": "ref",
+"pose": "point",
+"x": 720
+}
+]
+},
+{
+"scene": "idea",
+"t": "One day, he was driving and stopped at a traffic light.",
+"props": [
+{
+"what": "traffic",
+"x": 540,
+"y": 1250
+}
+],
+"spot": "corner"
+},
+{
+"scene": "idea",
+"t": "Yellow means careful. Red means stop.",
+"props": [
+{
+"what": "card_y",
+"x": 360,
+"y": 1100
+},
+{
+"what": "card_r",
+"x": 720,
+"y": 1100
+}
+]
+},
+{
+"scene": "idea",
+"t": "Everyone understands that, in any language.",
+"pill": "EVERY LANGUAGE",
+"props": [
+{
+"what": "globe",
+"x": 540,
+"y": 1250
+}
+]
+},
+{
+"scene": "first",
+"t": "Cards were first used at the nineteen seventy World Cup.",
+"big": "1970",
+"big_col": "y",
+"chars": [
+{
+"who": "ref",
+"pose": "up",
+"x": 540
+}
+],
+"props": [
+{
+"what": "card_y",
+"x": 780,
+"y": 1000,
+"s": 0.7
+}
+],
+"spot": "goal_r"
+},
+{
+"scene": "cta",
+"t": "Yellow or red: which card would you get the most?",
+"title": "WHICH CARD?",
+"cta": [
+"YELLOW",
+"RED"
+],
+"chars": [
+{
+"who": "ref",
+"pose": "point",
+"x": 540
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow for a new football fact every day.",
+"title": "WHICH CARD?",
+"keep": true,
+"cta": [
+"YELLOW",
+"RED"
+],
+"follow": true,
+"chars": [
+{
+"who": "ref",
+"pose": "up",
+"x": 540
+}
+]
+}
+]

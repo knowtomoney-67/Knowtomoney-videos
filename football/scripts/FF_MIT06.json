@@ -1,0 +1,90 @@
+[
+{
+"scene": "hook",
+"t": "Soon, you will control a football career.",
+"title": "NEW SERIES",
+"title2": "ROAD TO LEGEND",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "center"
+},
+{
+"scene": "idea",
+"t": "A sixteen year old talent. Every decision is made by you, in the comments.",
+"pill": "YOU DECIDE EVERYTHING",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "run",
+"x": 540
+}
+],
+"spot": "wing"
+},
+{
+"scene": "idea",
+"t": "Legend, or flop? It's up to you.",
+"checks": [
+"LEGEND",
+"FLOP"
+],
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "q",
+"t": "First decision: which country is he from?",
+"title": "HIS COUNTRY?",
+"props": [
+{
+"what": "globe",
+"x": 540,
+"y": 1250
+}
+],
+"spot": "center"
+},
+{
+"scene": "cta",
+"t": "Comment a country. The most liked comment wins.",
+"title": "HIS COUNTRY?",
+"keep": true,
+"pill2": "MOST LIKED COMMENT WINS",
+"props": [
+{
+"what": "globe",
+"x": 540,
+"y": 1250
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow, so you don't miss the start.",
+"title": "HIS COUNTRY?",
+"keep": true,
+"follow": "FOLLOW @FOOTBALLFACTS-67 · NEW GAME DAILY",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+]
+}
+]

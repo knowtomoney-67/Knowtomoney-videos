@@ -1,0 +1,181 @@
+[
+{
+"scene": "hook",
+"t": "Only one player in history has done this.",
+"title": "ONLY ONE PLAYER",
+"chars": [
+{
+"who": "player",
+"kit": "yellow",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+],
+"props": [
+{
+"what": "trophy",
+"x": 820,
+"y": 1250,
+"s": 0.7
+}
+],
+"spot": "center"
+},
+{
+"scene": "who",
+"t": "Win the World Cup three times.",
+"big": "3×",
+"big_col": "y",
+"props": [
+{
+"what": "trophy",
+"x": 300,
+"y": 1250,
+"s": 0.6
+},
+{
+"what": "trophy",
+"x": 540,
+"y": 1250,
+"s": 0.6
+},
+{
+"what": "trophy",
+"x": 780,
+"y": 1250,
+"s": 0.6
+}
+]
+},
+{
+"scene": "who",
+"t": "His name: Pelé, from Brazil.",
+"title": "PELÉ",
+"title2": "BRAZIL",
+"chars": [
+{
+"who": "player",
+"kit": "yellow",
+"pose": "up",
+"x": 540
+}
+],
+"spot": "goal_r"
+},
+{
+"scene": "years",
+"t": "He won in nineteen fifty eight, at just seventeen years old.",
+"stat": [
+"1958",
+"AGE 17"
+],
+"chars": [
+{
+"who": "player",
+"kit": "yellow",
+"pose": "run",
+"x": 540
+}
+],
+"spot": "wing"
+},
+{
+"scene": "years",
+"t": "Again in nineteen sixty two.",
+"stat": [
+"1962",
+"WIN #2"
+],
+"chars": [
+{
+"who": "player",
+"kit": "yellow",
+"pose": "run",
+"x": 540
+}
+]
+},
+{
+"scene": "years",
+"t": "And one more time in nineteen seventy.",
+"stat": [
+"1970",
+"WIN #3"
+],
+"chars": [
+{
+"who": "player",
+"kit": "yellow",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+],
+"props": [
+{
+"what": "trophy",
+"x": 820,
+"y": 1250,
+"s": 0.6
+}
+]
+},
+{
+"scene": "now",
+"t": "No other player has won more than two.",
+"pill": "NOBODY ELSE: MORE THAN 2",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "stand",
+"x": 360
+},
+{
+"who": "player",
+"kit": "white",
+"pose": "stand",
+"x": 720
+}
+],
+"spot": "center"
+},
+{
+"scene": "cta",
+"t": "Will anyone ever break this record? Yes or no?",
+"title": "EVER BROKEN?",
+"cta": [
+"YES",
+"NO"
+],
+"chars": [
+{
+"who": "player",
+"kit": "yellow",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow for a new football fact every day.",
+"title": "EVER BROKEN?",
+"keep": true,
+"cta": [
+"YES",
+"NO"
+],
+"follow": true,
+"chars": [
+{
+"who": "player",
+"kit": "yellow",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+]
+}
+]

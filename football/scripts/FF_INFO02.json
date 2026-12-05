@@ -1,0 +1,172 @@
+[
+{
+"scene": "hook",
+"t": "What happens if the ball hits the referee?",
+"title": "BALL HITS REF?",
+"chars": [
+{
+"who": "ref",
+"pose": "stand",
+"x": 540,
+"wiggle": true
+}
+],
+"spot": "center"
+},
+{
+"scene": "old",
+"t": "For a long time, the answer was simple: nothing. Play on.",
+"pill": "THE OLD RULE",
+"chars": [
+{
+"who": "ref",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "wing"
+},
+{
+"scene": "old",
+"t": "The referee counted like part of the pitch.",
+"pill": "REF = PART OF THE PITCH",
+"chars": [
+{
+"who": "ref",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "new",
+"t": "But since twenty nineteen, it's different.",
+"big": "2019",
+"big_col": "y",
+"chars": [
+{
+"who": "ref",
+"pose": "point",
+"x": 540
+}
+],
+"spot": "box_l"
+},
+{
+"scene": "new",
+"t": "If the ball hits the referee and goes straight into the goal,",
+"pill": "BALL > REF > GOAL",
+"props": [
+{
+"what": "goal",
+"x": 700,
+"y": 1250,
+"s": 0.8
+}
+],
+"chars": [
+{
+"who": "ref",
+"pose": "stand",
+"x": 380
+}
+],
+"shot": [
+[
+380,
+900
+],
+[
+720,
+1120
+]
+]
+},
+{
+"scene": "new",
+"t": "the goal does not count.",
+"stamp": [
+"NO GOAL",
+"r"
+],
+"chars": [
+{
+"who": "ref",
+"pose": "point",
+"x": 540
+}
+]
+},
+{
+"scene": "new",
+"t": "Same if the other team gets the ball, or starts a promising attack.",
+"checks": [
+"POSSESSION",
+"ATTACK",
+"GOAL"
+],
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "run",
+"x": 540
+}
+],
+"spot": "wing"
+},
+{
+"scene": "drop",
+"t": "Then the referee stops the game for a dropped ball.",
+"pill": "DROPPED BALL",
+"chars": [
+{
+"who": "ref",
+"pose": "stand",
+"x": 540
+}
+],
+"props": [
+{
+"what": "ball",
+"x": 540,
+"y": 1320
+}
+],
+"spot": "center"
+},
+{
+"scene": "cta",
+"t": "Fair rule or not? Tell me in the comments.",
+"title": "FAIR RULE?",
+"cta": [
+"FAIR",
+"UNFAIR"
+],
+"chars": [
+{
+"who": "ref",
+"pose": "up",
+"x": 540
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow for a new football fact every day.",
+"title": "FAIR RULE?",
+"keep": true,
+"cta": [
+"FAIR",
+"UNFAIR"
+],
+"follow": true,
+"chars": [
+{
+"who": "ref",
+"pose": "up",
+"x": 540
+}
+]
+}
+]

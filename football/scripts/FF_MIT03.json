@@ -1,0 +1,95 @@
+[
+{
+"scene": "hook",
+"t": "Build your dream player. Pick one from each row.",
+"title": "DREAM PLAYER",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "center"
+},
+{
+"scene": "r1",
+"t": "Shooting: A, Haaland. B, Mbappé. C, Kane.",
+"pill": "SHOOTING",
+"options": [
+"HAALAND",
+"MBAPPÉ",
+"KANE"
+],
+"pause": 1.2,
+"spot": "goal_r"
+},
+{
+"scene": "r2",
+"t": "Speed: A, Vinícius. B, Salah. C, Leão.",
+"pill": "SPEED",
+"options": [
+"VINÍCIUS",
+"SALAH",
+"LEÃO"
+],
+"pause": 1.2,
+"spot": "wing"
+},
+{
+"scene": "r3",
+"t": "Passing: A, De Bruyne. B, Pedri. C, Kroos.",
+"pill": "PASSING",
+"options": [
+"DE BRUYNE",
+"PEDRI",
+"KROOS"
+],
+"pause": 1.2,
+"spot": "center"
+},
+{
+"scene": "r4",
+"t": "Defending: A, Van Dijk. B, Rúben Dias. C, Saliba.",
+"pill": "DEFENDING",
+"options": [
+"VAN DIJK",
+"RÚBEN DIAS",
+"SALIBA"
+],
+"pause": 1.2,
+"spot": "box_l"
+},
+{
+"scene": "cta",
+"t": "Comment your four letters. For example: A B C A.",
+"title": "YOUR CODE?",
+"big": "A B C A",
+"big_col": "y",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "up",
+"x": 540
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow for a new game every day.",
+"title": "YOUR CODE?",
+"keep": true,
+"follow": "FOLLOW @FOOTBALLFACTS-67 · NEW GAME DAILY",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+]
+}
+]

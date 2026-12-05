@@ -1,0 +1,160 @@
+[
+{
+"scene": "hook",
+"t": "This is the highest score in football history.",
+"title": "WORLD RECORD",
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "goal_l"
+},
+{
+"scene": "score",
+"t": "One hundred forty nine to zero.",
+"count": [
+0,
+149,
+" - 0"
+],
+"props": [
+{
+"what": "board",
+"x": 540,
+"y": 1200,
+"label": "149 - 0|MADAGASCAR · 2002"
+}
+]
+},
+{
+"scene": "score",
+"t": "It happened in Madagascar, in two thousand two.",
+"pill": "MADAGASCAR · 2002",
+"props": [
+{
+"what": "globe",
+"x": 540,
+"y": 1250,
+"s": 1.2
+}
+],
+"spot": "center"
+},
+{
+"scene": "why",
+"t": "But the winners didn't score a single goal themselves.",
+"pill": "WINNERS SCORED: 0",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "why",
+"t": "The other team was angry about a referee decision.",
+"pill": "ANGRY AT THE REF",
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "stand",
+"x": 380,
+"wiggle": true
+},
+{
+"who": "ref",
+"pose": "point",
+"x": 720
+}
+],
+"tint": "r",
+"spot": "box_r"
+},
+{
+"scene": "why",
+"t": "So they kept shooting into their own goal. Again and again.",
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "run",
+"x": 540
+}
+],
+"props": [
+{
+"what": "goal",
+"x": 540,
+"y": 1300,
+"s": 0.9
+}
+],
+"count": [
+0,
+149,
+" OWN GOALS"
+],
+"count_y": 420
+},
+{
+"scene": "end",
+"t": "The coach and players were punished afterwards.",
+"stamp": [
+"BANNED",
+"r"
+],
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "center"
+},
+{
+"scene": "cta",
+"t": "Crazy protest or totally stupid? Comment below.",
+"title": "CRAZY OR STUPID?",
+"cta": [
+"CRAZY",
+"STUPID"
+],
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow for a new football fact every day.",
+"title": "CRAZY OR STUPID?",
+"keep": true,
+"cta": [
+"CRAZY",
+"STUPID"
+],
+"follow": true,
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "up",
+"x": 540
+}
+]
+}
+]

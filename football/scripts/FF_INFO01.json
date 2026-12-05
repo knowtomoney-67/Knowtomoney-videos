@@ -1,0 +1,13 @@
+[
+{"scene":"hook","t":"This goal would not count.","title":"NO GOAL?!","chars":[{"who":"player","kit":"red","pose":"up","x":540}],"spot":"goal_r"},
+{"scene":"throw","t":"A player takes a throw-in, and the ball flies straight into the net.","pill":"THROW-IN","chars":[{"who":"player","kit":"red","pose":"up","x":220}],"props":[{"what":"goal","x":700,"y":1250,"s":0.8}],"shot":[[220,900],[720,1120]],"arc":260},
+{"scene":"throw","t":"No one else touched it.","pill":"NOBODY TOUCHED IT","chars":[{"who":"keeper","pose":"stand","x":700,"wiggle":true}],"props":[{"what":"goal","x":700,"y":1250,"s":0.8}]},
+{"scene":"rule","t":"The referee says: no goal.","chars":[{"who":"ref","pose":"point","x":540}],"stamp":["NO GOAL","r"],"spot":"center"},
+{"scene":"rule","t":"Because you can't score directly from a throw-in.","title":"THE RULE","title2":"LAW 15","chars":[{"who":"ref","pose":"point","x":540}]},
+{"scene":"what","t":"If it goes into the other team's goal, it's a goal kick.","pill":"OPPONENT'S GOAL","pill2":"= GOAL KICK","chars":[{"who":"keeper","pose":"stand","x":540}],"spot":"goal_l"},
+{"scene":"what","t":"And if you throw it into your own goal?","pill":"YOUR OWN GOAL?","chars":[{"who":"player","kit":"red","pose":"stand","x":540,"wiggle":true}]},
+{"scene":"what","t":"No own goal either. It's a corner kick.","stamp":["CORNER","y"],"chars":[{"who":"player","kit":"blue","pose":"up","x":540,"jump":true}],"spot":"corner"},
+{"scene":"twist","t":"But if anyone touches the ball on the way, the goal counts.","pill":"ONE TOUCH = GOAL","chars":[{"who":"player","kit":"red","pose":"up","x":380,"jump":true},{"who":"player","kit":"red","pose":"up","x":700,"jump":true}],"spot":"goal_r"},
+{"scene":"cta","t":"Did you know this rule? Yes or no, tell me in the comments.","title":"DID YOU KNOW?","cta":["YES","NO"],"chars":[{"who":"player","kit":"red","pose":"stand","x":540}],"spot":"center"},
+{"scene":"cta","t":"Follow for a new football fact every day.","title":"DID YOU KNOW?","keep":true,"cta":["YES","NO"],"follow":true,"chars":[{"who":"player","kit":"red","pose":"up","x":540,"jump":true}]}
+]

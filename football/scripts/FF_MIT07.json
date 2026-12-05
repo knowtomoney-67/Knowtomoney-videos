@@ -1,0 +1,74 @@
+[
+{
+"scene": "hook",
+"t": "Our new player needs a name.",
+"title": "NAME HIM!",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "center"
+},
+{
+"scene": "idea",
+"t": "He's sixteen, and his football career starts tomorrow.",
+"pill": "AGE 16 · STARTS TOMORROW",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "run",
+"x": 540
+}
+],
+"spot": "wing"
+},
+{
+"scene": "idea",
+"t": "You decide every step, in the comments.",
+"pill": "YOU DECIDE",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "q",
+"t": "Comment a first and last name. The most liked comment wins.",
+"title": "HIS NAME?",
+"pill2": "MOST LIKED COMMENT WINS",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "up",
+"x": 540
+}
+],
+"spot": "center"
+},
+{
+"scene": "cta",
+"t": "Follow, so you don't miss episode one.",
+"title": "HIS NAME?",
+"keep": true,
+"follow": "FOLLOW @FOOTBALLFACTS-67 · NEW GAME DAILY",
+"chars": [
+{
+"who": "player",
+"kit": "white",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+]
+}
+]

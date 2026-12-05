@@ -1,0 +1,121 @@
+[
+{
+"scene": "hook",
+"t": "You can only pick one. Messi or Ronaldo?",
+"title": "PICK ONE",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "stand",
+"x": 330,
+"label": "MESSI"
+},
+{
+"who": "player",
+"kit": "red",
+"pose": "stand",
+"x": 750,
+"label": "RONALDO"
+}
+],
+"spot": "center"
+},
+{
+"scene": "vs",
+"t": "Messi: eight Ballon d'Or awards and a World Cup.",
+"pill": "MESSI",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "up",
+"x": 540
+}
+],
+"spot": "goal_l"
+},
+{
+"scene": "vs",
+"t": "Ronaldo: five Ballon d'Or awards and more official goals than anyone.",
+"pill": "RONALDO",
+"chars": [
+{
+"who": "player",
+"kit": "red",
+"pose": "up",
+"x": 540
+}
+],
+"spot": "goal_r"
+},
+{
+"scene": "pick",
+"t": "No both. No neither. Just one.",
+"big": "ONLY ONE!",
+"big_col": "y",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "stand",
+"x": 330
+},
+{
+"who": "player",
+"kit": "red",
+"pose": "stand",
+"x": 750
+}
+],
+"spot": "center"
+},
+{
+"scene": "cta",
+"t": "Comment Messi or Ronaldo. Let's see who wins.",
+"title": "WHO WINS?",
+"cta": [
+"MESSI",
+"RONALDO"
+],
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "stand",
+"x": 330
+},
+{
+"who": "player",
+"kit": "red",
+"pose": "stand",
+"x": 750
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow for a new game every day.",
+"title": "WHO WINS?",
+"keep": true,
+"cta": [
+"MESSI",
+"RONALDO"
+],
+"follow": "FOLLOW @FOOTBALLFACTS-67 · NEW GAME DAILY",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "up",
+"x": 330
+},
+{
+"who": "player",
+"kit": "red",
+"pose": "up",
+"x": 750
+}
+]
+}
+]

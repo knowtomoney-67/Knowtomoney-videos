@@ -1,0 +1,122 @@
+[
+{
+"scene": "hook",
+"t": "No goalkeeper has done this since nineteen sixty three.",
+"title": "ONLY ONE KEEPER",
+"chars": [
+{
+"who": "keeper",
+"pose": "up",
+"x": 540
+}
+],
+"spot": "goal_l"
+},
+{
+"scene": "who",
+"t": "Win the Ballon d'Or, the award for the best player in the world.",
+"pill": "BALLON D'OR",
+"props": [
+{
+"what": "trophy",
+"x": 540,
+"y": 1250,
+"s": 0.8
+}
+]
+},
+{
+"scene": "who",
+"t": "The only keeper who ever won it: Lev Yashin.",
+"title": "LEV YASHIN",
+"title2": "1963",
+"chars": [
+{
+"who": "keeper",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+],
+"spot": "goal_r"
+},
+{
+"scene": "spider",
+"t": "He played for the Soviet Union, always dressed in black.",
+"pill": "ALWAYS IN BLACK",
+"chars": [
+{
+"who": "player",
+"kit": "ref",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "spider",
+"t": "Fans called him the Black Spider.",
+"big": "BLACK SPIDER",
+"big_size": 120,
+"chars": [
+{
+"who": "player",
+"kit": "ref",
+"pose": "up",
+"x": 540
+}
+]
+},
+{
+"scene": "why",
+"t": "He was one of the first keepers to come off his line and command the whole box.",
+"pill": "COMMANDED THE BOX",
+"chars": [
+{
+"who": "player",
+"kit": "ref",
+"pose": "run",
+"x": 540,
+"move": [
+380,
+700
+]
+}
+],
+"spot": "box_l"
+},
+{
+"scene": "cta",
+"t": "Should a keeper win it again? Yes or no?",
+"title": "AGAIN?",
+"cta": [
+"YES",
+"NO"
+],
+"chars": [
+{
+"who": "keeper",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow for a new football fact every day.",
+"title": "AGAIN?",
+"keep": true,
+"cta": [
+"YES",
+"NO"
+],
+"follow": true,
+"chars": [
+{
+"who": "keeper",
+"pose": "up",
+"x": 540
+}
+]
+}
+]

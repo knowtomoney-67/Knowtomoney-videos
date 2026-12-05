@@ -1,0 +1,126 @@
+[
+{
+"scene": "hook",
+"t": "Would you rather...",
+"title": "WOULD YOU RATHER",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "stand",
+"x": 540
+}
+],
+"spot": "center"
+},
+{
+"scene": "a",
+"t": "Win the World Cup once,",
+"pill": "A: WORLD CUP ONCE",
+"props": [
+{
+"what": "trophy",
+"x": 540,
+"y": 1250,
+"s": 0.8
+}
+],
+"spot": "goal_l"
+},
+{
+"scene": "b",
+"t": "or win the Champions League five times?",
+"pill": "B: CHAMPIONS LEAGUE 5×",
+"props": [
+{
+"what": "trophy",
+"x": 300,
+"y": 1250,
+"s": 0.45
+},
+{
+"what": "trophy",
+"x": 420,
+"y": 1250,
+"s": 0.45
+},
+{
+"what": "trophy",
+"x": 540,
+"y": 1250,
+"s": 0.45
+},
+{
+"what": "trophy",
+"x": 660,
+"y": 1250,
+"s": 0.45
+},
+{
+"what": "trophy",
+"x": 780,
+"y": 1250,
+"s": 0.45
+}
+],
+"spot": "goal_r"
+},
+{
+"scene": "think",
+"t": "Think about it. One night for your country, or years of glory with your club.",
+"big": "A OR B?",
+"big_col": "y",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "stand",
+"x": 330
+},
+{
+"who": "player",
+"kit": "red",
+"pose": "stand",
+"x": 750
+}
+],
+"spot": "center"
+},
+{
+"scene": "cta",
+"t": "Comment A or B.",
+"title": "A OR B?",
+"cta": [
+"A",
+"B"
+],
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "stand",
+"x": 540
+}
+]
+},
+{
+"scene": "cta",
+"t": "Follow for a new game every day.",
+"title": "A OR B?",
+"keep": true,
+"cta": [
+"A",
+"B"
+],
+"follow": "FOLLOW @FOOTBALLFACTS-67 · NEW GAME DAILY",
+"chars": [
+{
+"who": "player",
+"kit": "blue",
+"pose": "up",
+"x": 540,
+"jump": true
+}
+]
+}
+]

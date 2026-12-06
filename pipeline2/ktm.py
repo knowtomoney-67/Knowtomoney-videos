@@ -83,6 +83,34 @@ def piggy(ui, x, y, s=1.0):
     d.ellipse([x + 30 * s, y - 90 * s, x + 42 * s, y - 78 * s], fill=(40, 40, 48, 255))
 
 
+def doc_prop(ui, x, y, label, t, talk=True):
+    """Talking paper form (for format 13 'object explains itself'). (x, y) = bottom centre."""
+    d = ImageDraw.Draw(ui)
+    a = ease_out(min(1, t / 0.3))
+    if a <= 0:
+        return
+    bob = math.sin(t * 5) * 10
+    w, h = 300 * a, 400 * a
+    x0, y0 = x - w / 2, y - h + bob
+    d.rounded_rectangle([x0 + 14, y0 + 14, x0 + w + 14, y0 + h + 14], 18, fill=(0, 0, 0, 90))
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 18, fill=(252, 252, 246, 255), outline=(20, 24, 36, 255), width=6)
+    d.polygon([(x0 + w - 70 * a, y0), (x0 + w, y0 + 70 * a), (x0 + w - 70 * a, y0 + 70 * a)], fill=(215, 215, 205, 255), outline=(20, 24, 36, 255))
+    if a < 0.9:
+        return
+    f = font(30)
+    d.text((x, y0 + 42), label, font=f, fill=(20, 24, 36, 255), anchor="mm")
+    for k in range(3):
+        d.rounded_rectangle([x0 + 40, y0 + 80 + k * 30, x0 + w - 40 - (k % 2) * 60, y0 + 92 + k * 30], 6, fill=(170, 176, 190, 255))
+    ey = y0 + 215
+    for ex in (x - 55, x + 55):
+        d.ellipse([ex - 24, ey - 30, ex + 24, ey + 30], fill=(255, 255, 255, 255), outline=(20, 24, 36, 255), width=5)
+        d.ellipse([ex - 11, ey - 8, ex + 13, ey + 18], fill=(20, 24, 36, 255))
+    mo = (abs(math.sin(t * 13)) * 34 + 6) if talk else 8
+    d.rounded_rectangle([x - 50, ey + 60, x + 50, ey + 60 + mo], 16, fill=(150, 40, 50, 255), outline=(20, 24, 36, 255), width=5)
+    d.rounded_rectangle([x0 + 40, y0 + h - 60, x0 + 120, y0 + h - 30], 6, outline=(20, 24, 36, 255), width=4)
+    d.line([(x0 + 48, y0 + h - 46), (x0 + 70, y0 + h - 34), (x0 + 112, y0 + h - 70)], fill=TW.G + (255,), width=8)
+
+
 def txt_lines(ui, lines, y0, t):
     """KTM style: big words, coloured word gets a coloured box."""
     d = ImageDraw.Draw(ui)
@@ -145,7 +173,7 @@ def frame(t):
     d = ImageDraw.Draw(ui)
     GY = 1240
     who = [w for w in ("tim", "max") if l.get(w)]
-    xs = {"tim": 330, "max": 750} if len(who) == 2 else {w: FW / 2 for w in who}
+    xs = {"tim": 330, "max": 750} if len(who) == 2 else {w: (330 if l.get("doc") else FW / 2) for w in who}
     for w in who:
         pose = l[w]
         leg = int(t * 4) % 2 if pose == "walk" else 0
@@ -164,6 +192,10 @@ def frame(t):
         coin_stack(ui, cx_, GY, int(l["coins"]), lt)
     if l.get("piggy"):
         piggy(ui, FW / 2 + 300 if who else FW / 2, GY)
+    if l.get("doc"):
+        dx = FW / 2 if len(who) != 1 else 760
+        dy = GY if len(who) < 2 else 1000
+        doc_prop(ui, dx, dy, l["doc"], lt, talk=l.get("talk", True))
     if l.get("txt"):
         txt_lines(ui, l["txt"], 300, lt)
     if l.get("stat"):

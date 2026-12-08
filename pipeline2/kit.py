@@ -234,6 +234,9 @@ def subtitle(layer, chunks, t, y=1450, hl=(255, 214, 48)):
                 else:
                     cur = test
             lines.append(cur)
+            wmax = max(d.textlength(ln, font=f) for ln in lines)
+            if wmax > FW - 80:  # single very long word: shrink to fit
+                f = font(max(40, int(92 * sc * (FW - 80) / wmax)))
             for k, ln in enumerate(lines):
                 yy = y + (k - (len(lines) - 1) / 2) * 104
                 d.text((FW / 2 + 5, yy + 7), ln, font=f, fill=(0, 0, 0, 110), anchor="mm")

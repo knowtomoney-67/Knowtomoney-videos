@@ -113,6 +113,8 @@ def render_town(grade="none"):
                 W.draw_tree(d, x + 6, t - 1, 0.7, (68, 160, 80))
     if grade == "cold":
         im = Image.blend(im, Image.new("RGB", im.size, (70, 110, 170)), 0.18)
+    elif grade == "night":
+        im = Image.blend(im, Image.new("RGB", im.size, (16, 22, 64)), 0.55)
     elif grade == "gold":
         im = Image.blend(im, Image.new("RGB", im.size, (255, 196, 90)), 0.14)
     return im

@@ -14,7 +14,7 @@ Rendert mit PIL (kein Blender): ~1,5 Min. für ein 65-s-Video.
 ## script.json – Felder pro Zeile
 - `t` Sprechertext (Pflicht)
 - `shot`: `map` | `bank` | `home_max` | `home_tim` | `shop` | `office` | `duo`
-- `grade`: `none` | `cold` (Max-Problem) | `gold` (Tim-Erfolg)
+- `grade`: `none` | `cold` (Max-Problem) | `gold` (Tim-Erfolg) | `night` (Nacht/Silvester)
 - `txt`: Titelzeilen oben, max. 2 Zeilen à 1–3 Wörter: `[["MAX, 23:", null], ["IM DISPO", "r"]]` (Farbe null/r/g/y)
 - `tim` / `max`: Pose `idle` | `sad` | `happy` | `shock` | `thumbs` | `wave` | `walk` (weglassen = nicht im Bild)
 - `stat`: `["LABEL", "1.200 €", "r"]` – Zähler-Box unten, Zahl zählt hoch
@@ -24,5 +24,6 @@ Rendert mit PIL (kein Blender): ~1,5 Min. für ein 65-s-Video.
 - `bars`: `[["NOTGROSCHEN", 95, "g"], ...]` – Rangliste (max. 4)
 - `doors`: 3, optional `open`: Index – Tür-Auswahl
 - `coins`: Anzahl Münzen im Stapel · `piggy`: true – Sparschwein
+- `fireworks`: true – bunte Feuerwerks-Explosionen im Hintergrund
 - `card`: "3 MONATE VORHER" – Zwischentitel über abgedunkeltem Bild
 Endkarte „FOLG MIR! @knowtomoney67 / Allgemeine Infos – keine Anlageberatung“ kommt automatisch.

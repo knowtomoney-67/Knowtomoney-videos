@@ -111,6 +111,23 @@ def doc_prop(ui, x, y, label, t, talk=True):
     d.line([(x0 + 48, y0 + h - 46), (x0 + 70, y0 + h - 34), (x0 + 112, y0 + h - 70)], fill=TW.G + (255,), width=8)
 
 
+def fireworks(ui, t):
+    """Coloured bursts behind titles/figures (line field "fireworks": true, best with grade "night")."""
+    d = ImageDraw.Draw(ui)
+    cols = [TW.Y, TW.R, TW.G, (96, 165, 250), (232, 121, 249)]
+    pos = [(210, 640), (860, 560), (540, 760), (170, 960), (900, 900)]
+    for k, (x, y) in enumerate(pos):
+        q = ((t - k * 0.37) % 1.85) / 1.85
+        if t < k * 0.2:
+            continue
+        rr = 190 * ease_out(min(1, q * 1.6)); a = int(255 * max(0, 1 - q) ** 0.8); sz = 11 * (1 - q) + 3
+        for n in range(14):
+            an = n / 14 * 6.283
+            for f in (1, 0.62):
+                px, py = x + math.cos(an) * rr * f, y + math.sin(an) * rr * f + 70 * q * q
+                d.rectangle([px - sz, py - sz, px + sz, py + sz], fill=cols[k] + (a,))
+
+
 def txt_lines(ui, lines, y0, t):
     """KTM style: big words, coloured word gets a coloured box."""
     d = ImageDraw.Draw(ui)
@@ -171,6 +188,8 @@ def frame(t):
     base.alpha_composite(VIG)
     ui = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
     d = ImageDraw.Draw(ui)
+    if l.get("fireworks"):
+        fireworks(ui, lt)
     GY = 1240
     who = [w for w in ("tim", "max") if l.get(w)]
     xs = {"tim": 330, "max": 750} if len(who) == 2 else {w: (330 if l.get("doc") else FW / 2) for w in who}

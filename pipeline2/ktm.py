@@ -237,7 +237,7 @@ def frame(t):
         stamp(ui, s, FW / 2, l.get("stamp_y", 760), t=(lt - 0.4) / 0.4, color=COL.get(c, TW.R), size=100)
     if l.get("comment"):
         u, m = l["comment"]
-        comment(ui, u, m, FW / 2, 760, t=lt / 0.4, w=880)
+        comment(ui, u, m, FW / 2, l.get("comment_y", 760), t=lt / 0.4, w=880)
     if l.get("bars"):
         for n, (lab, pct, c) in enumerate(l["bars"]):
             tt = ease_out((lt - n * 0.15) / 0.4)

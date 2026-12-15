@@ -23,6 +23,7 @@ Rendert mit PIL (kein Blender): ~1,5 Min. für ein 65-s-Video.
 - `stamp_y`: Höhe des Stempels (Standard 760; 620 = über dem Namensschild)
 - `sub`: abweichender Untertitel-Text, z. B. Ziffern statt ausgeschriebener Zahlen
 - `comment`: `["lisa.spart", "Text"]` – nachgebaute Kommentar-Blase (erfundene Namen, keine echten Nutzer)
+- `comment_y`: Höhe der Kommentar-Blase (Standard 760; 600 = über den Namensschildern)
 - `bars`: `[["NOTGROSCHEN", 95, "g"], ...]` – Rangliste (max. 4)
 - `doors`: 3, optional `open`: Index – Tür-Auswahl
 - `coins`: Anzahl Münzen im Stapel · `piggy`: true – Sparschwein

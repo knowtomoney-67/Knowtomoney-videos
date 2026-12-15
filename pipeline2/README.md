@@ -20,6 +20,8 @@ Rendert mit PIL (kein Blender): ~1,5 Min. für ein 65-s-Video.
 - `stat`: `["LABEL", "1.200 €", "r"]` – Zähler-Box unten, Zahl zählt hoch
 - `count`: `[0, 150000, "€"]` – große Zahl in der Mitte zählt hoch
 - `stamp`: `["FALSCH", "r"]` – Stempel (Mythos/Fakt)
+- `stamp_y`: Höhe des Stempels (Standard 760; 620 = über dem Namensschild)
+- `sub`: abweichender Untertitel-Text, z. B. Ziffern statt ausgeschriebener Zahlen
 - `comment`: `["lisa.spart", "Text"]` – nachgebaute Kommentar-Blase (erfundene Namen, keine echten Nutzer)
 - `bars`: `[["NOTGROSCHEN", 95, "g"], ...]` – Rangliste (max. 4)
 - `doors`: 3, optional `open`: Index – Tür-Auswahl

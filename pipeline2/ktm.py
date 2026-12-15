@@ -234,7 +234,7 @@ def frame(t):
         big_title(ui, fmt_de(k) + " " + suf, 820, 150, color=TW.Y, t=1)
     if l.get("stamp"):
         s, c = (l["stamp"] + ["r"])[:2]
-        stamp(ui, s, FW / 2, 760, t=(lt - 0.4) / 0.4, color=COL.get(c, TW.R), size=100)
+        stamp(ui, s, FW / 2, l.get("stamp_y", 760), t=(lt - 0.4) / 0.4, color=COL.get(c, TW.R), size=100)
     if l.get("comment"):
         u, m = l["comment"]
         comment(ui, u, m, FW / 2, 760, t=lt / 0.4, w=880)

@@ -166,6 +166,15 @@ def camera(l, p):
     return Cam(x + lerp(-50, 50, p) * 1.2, y + 330 * z, z * lerp(1.03, 0.97, p))
 
 
+def split_base(p):
+    """Format 19: left half Max' house (cold), right half Tim's house (gold)."""
+    out = Image.new("RGBA", (FW, FH))
+    for k, (pl, g) in enumerate((("home_max", "cold"), ("home_tim", "gold"))):
+        im = shot(town(g), camera({"shot": pl}, p)).convert("RGBA")
+        out.paste(im.crop((FW // 4, 0, FW // 4 + FW // 2, FH)), (k * FW // 2, 0))
+    return out
+
+
 def line_at(t):
     cur = LINES[0]
     for l in LINES:
@@ -184,15 +193,22 @@ def frame(t):
     p = (t - st) / max(0.1, nxt - st)
     lt = t - st  # time since line start
     cam = camera(l, p)
-    base = shot(town(l.get("grade")), cam).convert("RGBA")
+    if l.get("split"):
+        base = split_base(p)
+    else:
+        base = shot(town(l.get("grade")), cam).convert("RGBA")
     base.alpha_composite(VIG)
     ui = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
     d = ImageDraw.Draw(ui)
     if l.get("fireworks"):
         fireworks(ui, lt)
     GY = 1240
+    if l.get("split"):
+        d.rectangle([FW / 2 - 8, 0, FW / 2 + 8, FH], fill=(255, 255, 255, 255))
+        for k, s in enumerate(l.get("labels") or []):
+            pill(ui, s, 270 + 540 * k, 660, bg=(TW.R, TW.G)[k], fg=(255, 255, 255), size=62, t=(lt - 0.5 - k * 0.5) / 0.3)
     who = [w for w in ("tim", "max") if l.get(w)]
-    xs = {"tim": 330, "max": 750} if len(who) == 2 else {w: (330 if l.get("doc") else FW / 2) for w in who}
+    xs = {"max": 270, "tim": 810} if l.get("split") else {"tim": 330, "max": 750} if len(who) == 2 else {w: (330 if l.get("doc") else FW / 2) for w in who}
     for w in who:
         pose = l[w]
         leg = int(t * 4) % 2 if pose == "walk" else 0
@@ -201,7 +217,7 @@ def frame(t):
         place(ui, pspr(w, pose, leg), xs[w] + shake, GY - bob, scale=1.25)
         im, (ax, ay) = pspr(w, pose, leg); ay *= 1.25
         pill(ui, w.upper(), xs[w], GY - ay - 40 - bob, bg=(255, 255, 255) if w == "tim" else ORANGE, fg=(20, 24, 36) if w == "tim" else (255, 255, 255), size=36, t=1)
-        if pose == "shock":
+        if pose == "shock" and not l.get("split"):
             big_title(ui, "!", GY - ay - 130, 110, color=TW.R)
         if pose == "sad":
             yy = GY - ay + 40 + (lt * 60) % 40

@@ -28,5 +28,6 @@ Rendert mit PIL (kein Blender): ~1,5 Min. für ein 65-s-Video.
 - `doors`: 3, optional `open`: Index – Tür-Auswahl
 - `coins`: Anzahl Münzen im Stapel · `piggy`: true – Sparschwein
 - `fireworks`: true – bunte Feuerwerks-Explosionen im Hintergrund
+- `split`: true – geteilter Bildschirm (links Max kalt, rechts Tim gold); `labels`: `["links", "rechts"]` – Schild pro Hälfte (rot/grün)
 - `card`: "3 MONATE VORHER" – Zwischentitel über abgedunkeltem Bild
 Endkarte „FOLG MIR! @knowtomoney67 / Allgemeine Infos – keine Anlageberatung“ kommt automatisch.

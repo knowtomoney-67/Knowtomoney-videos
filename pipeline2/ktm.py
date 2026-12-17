@@ -97,8 +97,11 @@ def doc_prop(ui, x, y, label, t, talk=True):
     d.polygon([(x0 + w - 70 * a, y0), (x0 + w, y0 + 70 * a), (x0 + w - 70 * a, y0 + 70 * a)], fill=(215, 215, 205, 255), outline=(20, 24, 36, 255))
     if a < 0.9:
         return
-    f = font(30)
-    d.text((x, y0 + 42), label, font=f, fill=(20, 24, 36, 255), anchor="mm")
+    fs = 30
+    while fs > 18 and d.textlength(label, font=font(fs)) > w - 100:
+        fs -= 1
+    f = font(fs)
+    d.text((x - 33, y0 + 42), label, font=f, fill=(20, 24, 36, 255), anchor="mm")
     for k in range(3):
         d.rounded_rectangle([x0 + 40, y0 + 80 + k * 30, x0 + w - 40 - (k % 2) * 60, y0 + 92 + k * 30], 6, fill=(170, 176, 190, 255))
     ey = y0 + 215
